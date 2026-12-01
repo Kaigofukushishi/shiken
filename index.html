@@ -1,0 +1,2051 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>介護福祉士国家試験 60日間合格プログラム＆就職・転職サポート</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans JP', 'Noto Sans SC', 'Noto Sans Devanagari', sans-serif;
+      background-color: #f8fafc;
+    }
+    ruby rt {
+      font-size: 0.62em;
+      color: #0284c7;
+      font-weight: 500;
+    }
+    .hide-furigana ruby rt {
+      display: none;
+    }
+    .tab-active {
+      border-bottom: 3px solid #0284c7;
+      color: #0284c7;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- LOGIN SCREEN -->
+  <div id="login-screen" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-sky-50 via-white to-teal-50 p-4">
+    <div class="max-w-lg w-full bg-white rounded-2xl shadow-xl border border-slate-100 p-6 sm:p-8">
+      <div class="text-center mb-5">
+        <span class="inline-block px-3 py-1 bg-sky-100 text-sky-700 text-xs font-bold rounded-full mb-2">
+          国家試験対策・多言語サポート（1日5問×60日間）＋合格後就職支援
+        </span>
+        <h1 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+          <ruby>介護福祉士<rt>かいごふくしし</rt></ruby><ruby>試験<rt>しけん</rt></ruby> 60<ruby>日間<rt>にちかん</rt></ruby>
+        </h1>
+        <p class="text-sm text-slate-500 mt-1">
+          ふりがな・音声・4ヶ国語解説・求人紹介＆転職サポート（合格＋面談特典あり）
+        </p>
+      </div>
+
+      <!-- STEP 1: GOOGLE FORM REGISTRATION BANNER -->
+      <div class="mb-5 p-4 rounded-xl bg-amber-50 border border-amber-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+        <div>
+          <div class="text-xs font-black text-amber-900">
+            📝 <ruby>初回登録<rt>しょかいとうろく</rt></ruby>・<ruby>合格特典エントリー<rt>ごうかくとくてん</rt></ruby>（Googleフォーム）
+          </div>
+          <p class="text-[11px] text-amber-800 mt-0.5 leading-relaxed">
+            初めて利用する方・合格後のお祝い特典（5,000円相当／転職面談同意者）をご希望の方は公式フォームへご登録ください。
+          </p>
+        </div>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScsIrE_BmmLoCmao0_5X-VoTNlZCdrwAGPX99uEyziZl-UCJg/viewform?usp=header"
+           target="_blank" rel="noopener noreferrer"
+           class="px-3.5 py-2 bg-amber-600 hover:bg-amber-700 text-white font-bold rounded-lg text-xs whitespace-nowrap shadow-sm transition">
+          登録フォームを開く ↗
+        </a>
+      </div>
+
+      <form id="login-form" class="space-y-4">
+        <div>
+          <label class="block text-sm font-bold text-slate-700 mb-1">
+            <ruby>氏名<rt>しめい</rt></ruby> <span class="text-rose-500">*</span>
+          </label>
+          <input type="text" id="input-name" required placeholder="例：グエン ヴァン アン"
+            class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-sm" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-bold text-slate-700 mb-1">
+              <ruby>学生番号<rt>がくせいばんごう</rt></ruby> <span class="text-rose-500">*</span>
+            </label>
+            <input type="text" id="input-student-id" required placeholder="例：2026KG001"
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-sm" />
+          </div>
+          <div>
+            <label class="block text-sm font-bold text-slate-700 mb-1">
+              <ruby>翻訳言語<rt>ほんやくげんご</rt></ruby>（サポート言語）
+            </label>
+            <select id="input-lang"
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-sm bg-white">
+              <option value="vi">🇻🇳 Tiếng Việt（ベトナム語）</option>
+              <option value="ne">🇳🇵 नेपाली（ネパール語）</option>
+              <option value="en">🇬🇧 English（英語）</option>
+              <option value="zh">🇨🇳 中文（中国語）</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-bold text-slate-700 mb-1">
+            <ruby>所属学校<rt>しょぞくがっこう</rt></ruby>・<ruby>勤務先<rt>きんむさき</rt></ruby>（<ruby>施設名<rt>しせつめい</rt></ruby>） <span class="text-rose-500">*</span>
+          </label>
+          <input type="text" id="input-org" required placeholder="例：湘南医療大学 介護福祉別科 / 特別養護老人ホーム〇〇"
+            class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-sm" />
+        </div>
+
+        <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+          <div class="flex items-center justify-between mb-1">
+            <label class="text-xs font-bold text-slate-700">
+              Googleスプレッドシート連携URL（自動接続済み）
+            </label>
+            <button type="button" onclick="toggleGasModal(true)" class="text-xs text-sky-600 hover:underline font-bold">
+              📋 連携スクリプトを確認
+            </button>
+          </div>
+          <input type="url" id="input-gas-url" value="https://script.google.com/macros/s/AKfycbwr0LxcQD5r71G32dEiNrlM-ocWyJsA3ZPKgIUSOoQKi61zmTQ94DhQT2vwgCzNO0deng/exec"
+            class="w-full px-3 py-2 rounded-lg border border-slate-300 focus:ring-2 focus:ring-sky-500 outline-none text-xs bg-white text-slate-600" />
+          <p class="text-[11px] text-slate-500 mt-1">
+            ※公式Googleスプレッドシートと接続済みです。学習進捗（1日5問×60日）と求人・転職相談希望が自動連携されます。
+          </p>
+        </div>
+
+        <button type="submit"
+          class="w-full py-3 bg-sky-600 hover:bg-sky-700 text-white font-bold rounded-xl shadow-md transition transform active:scale-[0.99] text-base">
+          <ruby>学習<rt>がくしゅう</rt></ruby>を<ruby>開始<rt>かいし</rt></ruby>する（ログイン）
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MAIN APP -->
+  <div id="app-screen" class="hidden flex-1 flex flex-col">
+    <!-- HEADER -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-sky-600 text-white flex items-center justify-center font-black text-lg shadow-sm">
+            介
+          </div>
+          <div>
+            <h1 class="font-black text-slate-900 text-base sm:text-lg leading-tight">
+              <ruby>介護福祉士<rt>かいごふくしし</rt></ruby> 60<ruby>日間<rt>にちかん</rt></ruby>マスター
+            </h1>
+            <p class="text-xs text-slate-500" id="header-user-info">
+              <!-- Populated by JS -->
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScsIrE_BmmLoCmao0_5X-VoTNlZCdrwAGPX99uEyziZl-UCJg/viewform?usp=header"
+             target="_blank" rel="noopener noreferrer"
+             class="px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 transition">
+            📝 受講登録・特典申請フォーム
+          </a>
+
+          <!-- Furigana Toggle -->
+          <button id="btn-furigana" onclick="toggleFurigana()"
+            class="px-3 py-1.5 rounded-lg text-xs font-bold bg-sky-50 text-sky-700 border border-sky-200 hover:bg-sky-100 transition">
+            ふりがな: ON
+          </button>
+
+          <!-- Language Selector -->
+          <select id="header-lang-select" onchange="changeLanguage(this.value)"
+            class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 border border-slate-200 outline-none">
+            <option value="vi">🇻🇳 Tiếng Việt</option>
+            <option value="ne">🇳🇵 नेपाली</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="zh">🇨🇳 中文</option>
+          </select>
+
+          <button onclick="logout()"
+            class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-500 hover:bg-slate-100 transition">
+            ログアウト
+          </button>
+        </div>
+      </div>
+
+      <!-- NAVIGATION TABS -->
+      <nav class="max-w-6xl mx-auto px-4 flex gap-6 overflow-x-auto text-sm">
+        <button onclick="switchTab('roadmap')" id="tab-roadmap" class="py-2.5 whitespace-nowrap tab-active">
+          📅 60<ruby>日間<rt>にちかん</rt></ruby>ロードマップ
+        </button>
+        <button onclick="switchTab('review')" id="tab-review" class="py-2.5 whitespace-nowrap text-slate-600 hover:text-sky-600 flex items-center gap-1.5">
+          🔁 <ruby>弱点<rt>じゃくてん</rt></ruby><ruby>克服<rt>こくふく</rt></ruby>（<ruby>間違<rt>まちが</rt></ruby>えた<ruby>問題<rt>もんだい</rt></ruby>）
+          <span id="wrong-count-badge" class="px-2 py-0.5 text-xs bg-rose-100 text-rose-700 rounded-full font-bold">0</span>
+        </button>
+        <button onclick="switchTab('analytics')" id="tab-analytics" class="py-2.5 whitespace-nowrap text-slate-600 hover:text-sky-600">
+          📊 <ruby>分野別<rt>ぶんやべつ</rt></ruby><ruby>分析<rt>ぶんせき</rt></ruby>・<ruby>対策<rt>たいさく</rt></ruby>
+        </button>
+        <button onclick="switchTab('jobs')" id="tab-jobs" class="py-2.5 whitespace-nowrap text-slate-600 hover:text-sky-600 flex items-center gap-1.5">
+          💼 <ruby>求人情報<rt>きゅうじんじょうほう</rt></ruby>・<ruby>転職支援<rt>てんしょくしえん</rt></ruby>
+          <span class="px-2 py-0.5 text-[10px] bg-emerald-100 text-emerald-700 rounded-full font-black">合格5s特典</span>
+        </button>
+        <button onclick="switchTab('ranking')" id="tab-ranking" class="py-2.5 whitespace-nowrap text-slate-600 hover:text-sky-600">
+          🏆 ランキング・<ruby>進捗管理<rt>しんちょくかんり</rt></ruby>
+        </button>
+      </nav>
+    </header>
+
+    <!-- CONTENT CONTAINER -->
+    <main class="max-w-6xl mx-auto w-full px-4 py-6 flex-1">
+
+      <!-- VIEW 1: 60-DAY ROADMAP -->
+      <section id="view-roadmap" class="space-y-6">
+        <!-- Career & Exam Bonus Quick Banner -->
+        <div class="bg-gradient-to-r from-emerald-600 to-teal-600 rounded-2xl p-4 sm:p-5 text-white shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <div class="inline-block px-2.5 py-0.5 bg-white/20 rounded-full text-[11px] font-bold mb-1">
+              🎁 国家試験合格＆キャリアサポート特典
+            </div>
+            <h3 class="text-base sm:text-lg font-black">
+              介護福祉士試験に合格＋転職面談（面談同意）で <span class="underline decoration-amber-300 decoration-2">5s（5,000円相当）プレゼント！</span>
+            </h3>
+            <p class="text-xs text-emerald-50 mt-0.5">
+              国家資格取得後の給与アップ・正社員登用・ビザ更新対応の優良施設求人を随時公開＆無料転職サポート中。
+            </p>
+          </div>
+          <button onclick="switchTab('jobs')"
+            class="px-4 py-2.5 bg-white text-emerald-800 hover:bg-emerald-50 font-black rounded-xl text-xs whitespace-nowrap shadow-sm transition">
+            💼 求人一覧・転職相談を見る →
+          </button>
+        </div>
+
+        <!-- Progress Overview Card -->
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <div class="text-xs font-bold text-sky-600 uppercase tracking-wider">試験直前 60日間集中プログラム（1日5問・全300問演習）</div>
+            <h2 class="text-xl font-black text-slate-900 mt-0.5">
+              <span id="completed-days-count">0</span> / 60 <ruby>日完了<rt>にちかんりょう</rt></ruby>
+            </h2>
+            <p class="text-xs text-slate-500 mt-1">
+              毎日5問ずつ合格基準（正答率60%以上）をクリアして、試験本番までの60日間を完走しましょう！
+            </p>
+          </div>
+          <div class="w-full sm:w-64">
+            <div class="flex justify-between text-xs font-bold mb-1">
+              <span>達成率</span>
+              <span id="progress-percent">0%</span>
+            </div>
+            <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+              <div id="progress-bar" class="bg-sky-600 h-3 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Domain Filter -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterDays('all')" class="day-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-slate-800 text-white" data-filter="all">すべて (1〜60日)</button>
+          <button onclick="filterDays('人間と社会')" class="day-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50" data-filter="人間と社会">① 人間と社会 (1〜10日)</button>
+          <button onclick="filterDays('介護')" class="day-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50" data-filter="介護">② 介護 (11〜30日)</button>
+          <button onclick="filterDays('こころとからだのしくみ')" class="day-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50" data-filter="こころとからだのしくみ">③ こころとからだ (31〜50日)</button>
+          <button onclick="filterDays('医療的ケア')" class="day-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50" data-filter="医療的ケア">④ 医療的ケア (51〜60日)</button>
+        </div>
+
+        <!-- 60 Days Grid -->
+        <div id="days-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-6 gap-3">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- VIEW 2: QUIZ INTERFACE -->
+      <section id="view-quiz" class="hidden max-w-3xl mx-auto space-y-5">
+        <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200 flex items-center justify-between">
+          <div>
+            <span id="quiz-badge" class="px-2.5 py-1 bg-sky-100 text-sky-700 text-xs font-bold rounded-lg">Day 1</span>
+            <h2 id="quiz-title" class="text-lg font-black text-slate-900 mt-1">介護の基本・尊厳の保持</h2>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="text-right">
+              <div class="text-[11px] text-slate-400 font-bold">経過時間</div>
+              <div id="quiz-timer" class="font-mono text-lg font-black text-slate-800">00:00</div>
+            </div>
+            <button onclick="exitQuiz()" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-600 hover:bg-slate-50">
+              一覧へ戻る
+            </button>
+          </div>
+        </div>
+
+        <!-- Question Card -->
+        <div id="quiz-card" class="bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-slate-200 space-y-5">
+          <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+            <span id="question-counter" class="text-sm font-bold text-sky-600">問題 1 / 5</span>
+            <div class="flex items-center gap-2">
+              <button onclick="speakCurrentQuestion()" class="px-3 py-1.5 rounded-lg bg-amber-50 text-amber-700 border border-amber-200 text-xs font-bold hover:bg-amber-100 flex items-center gap-1">
+                🔊 問題文を聴く
+              </button>
+              <button onclick="toggleTranslationBox()" class="px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-bold hover:bg-indigo-100">
+                🌐 翻訳表示/非表示
+              </button>
+            </div>
+          </div>
+
+          <!-- Japanese Question Text with Furigana -->
+          <div id="question-ja" class="text-base sm:text-lg font-bold text-slate-900 leading-relaxed">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Translated Question Text -->
+          <div id="question-trans" class="p-3.5 rounded-xl bg-indigo-50/70 border border-indigo-100 text-sm text-indigo-950">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Options -->
+          <div id="options-container" class="space-y-2.5">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Explanation & Glossary (Shown after answering) -->
+          <div id="explanation-box" class="hidden space-y-4 pt-4 border-t border-slate-200">
+            <div id="result-banner" class="p-3.5 rounded-xl font-bold text-sm flex items-center justify-between">
+              <!-- Correct / Incorrect banner -->
+            </div>
+
+            <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2">
+              <div class="flex items-center justify-between">
+                <h4 class="font-bold text-sm text-slate-800">📖 正解・解説（日本語）</h4>
+                <button onclick="speakExplanation()" class="text-xs text-sky-600 font-bold hover:underline">🔊 解説を聴く</button>
+              </div>
+              <p id="explanation-ja" class="text-sm text-slate-700 leading-relaxed"></p>
+              <p id="explanation-trans" class="text-sm text-indigo-900 bg-white p-3 rounded-lg border border-indigo-100 mt-2"></p>
+            </div>
+
+            <!-- Specialized Kaigo Vocabulary -->
+            <div class="bg-teal-50/60 rounded-xl p-4 border border-teal-200">
+              <h4 class="font-bold text-sm text-teal-900 mb-2.5">
+                💡 専門用語・重要単語（クリックで発音）
+              </h4>
+              <div id="vocab-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <div class="flex justify-end">
+              <button id="btn-next-question" onclick="nextQuestion()"
+                class="px-6 py-2.5 bg-sky-600 hover:bg-sky-700 text-white font-bold rounded-xl shadow-sm text-sm">
+                次の問題へ →
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: STACKED REVIEW (WRONG ANSWERS) -->
+      <section id="view-review" class="hidden max-w-3xl mx-auto space-y-5">
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h2 class="text-xl font-black text-slate-900">
+                🔁 弱点克服・積み重ね復習テスト
+              </h2>
+              <p class="text-sm text-slate-500 mt-1">
+                過去に間違えた問題が自動的に蓄積されます。正解するとリストから解除され、記憶を確実に定着させます。
+              </p>
+            </div>
+            <button onclick="startStackedReview()" id="btn-start-review"
+              class="px-5 py-3 bg-rose-600 hover:bg-rose-700 text-white font-bold rounded-xl shadow-sm text-sm whitespace-nowrap">
+              復習テストを開始する
+            </button>
+          </div>
+
+          <div id="wrong-questions-list" class="mt-6 space-y-3">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: WEAKNESS ANALYTICS & STUDY PLAN -->
+      <section id="view-analytics" class="hidden space-y-6">
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+          <h2 class="text-xl font-black text-slate-900 mb-1">📊 領域別正答率と個別学習アドバイス</h2>
+          <p class="text-sm text-slate-500 mb-6">あなたの解答データに基づき、苦手領域と優先対策ルートを自動診断します。</p>
+
+          <div id="domain-stats-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Populated by JS -->
+          </div>
+
+          <div id="study-recommendation-box" class="mt-6 p-5 rounded-xl bg-amber-50 border border-amber-200">
+            <h3 class="font-bold text-amber-900 text-base mb-1">🎯 あなた専用の合格ロードマップ提案</h3>
+            <p id="study-recommendation-text" class="text-sm text-amber-950 leading-relaxed">
+              まずは1日目の問題（5問）から解答を始めましょう。解答データが蓄積されると、ここに弱点補強プランが表示されます。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 5: KAIGOFUKUSHISHI JOBS & CAREER SUPPORT -->
+      <section id="view-jobs" class="hidden space-y-6">
+        <!-- Bonus Hero Banner -->
+        <div class="bg-gradient-to-br from-emerald-700 via-teal-700 to-sky-800 rounded-2xl p-6 sm:p-7 text-white shadow-md">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="space-y-2 max-w-2xl">
+              <span class="inline-block px-3 py-1 bg-amber-400 text-slate-950 text-xs font-black rounded-full">
+                🎉 合格お祝い＆キャリアアップ支援キャンペーン
+              </span>
+              <h2 class="text-2xl sm:text-3xl font-black leading-tight">
+                介護福祉士 <ruby>合格者<rt>ごうかくしゃ</rt></ruby>へ <span class="text-amber-300">5s（5,000円相当）</span> 進呈！
+              </h2>
+              <p class="text-sm text-emerald-50 leading-relaxed">
+                本プログラムで学習し<strong>介護福祉士国家試験に合格</strong>された方で、<strong>転職面談（面談同意）</strong>にご協力いただいた方全員に、合格祝いとして<strong>5s</strong>をお渡しします！在留資格（介護ビザ）の切替・更新や年収アップ転職も専任スタッフが無料サポートします。
+              </p>
+              <div class="pt-2 flex flex-wrap gap-3 text-xs font-bold">
+                <span class="px-3 py-1.5 rounded-lg bg-white/15">✅ 合格通知書の確認＋転職面談同意で5s進呈</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/15">✅ 介護ビザ更新・家族滞在相談OK</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/15">✅ 履歴書・面接対策（多言語対応）無料</span>
+              </div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-4 sm:p-5 shrink-0 flex flex-col gap-2.5 lg:w-72">
+              <div class="text-xs font-bold text-amber-200">▼ 合格特典・転職面談の事前エントリー</div>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLScsIrE_BmmLoCmao0_5X-VoTNlZCdrwAGPX99uEyziZl-UCJg/viewform?usp=header"
+                 target="_blank" rel="noopener noreferrer"
+                 class="w-full py-3 px-4 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black rounded-xl text-center text-sm shadow transition">
+                📝 Googleフォームで面談予約 ↗
+              </a>
+              <button onclick="openJobInquiryModal('合格祝い5s特典＋転職面談希望')"
+                class="w-full py-2.5 px-4 bg-white text-teal-900 hover:bg-teal-50 font-bold rounded-xl text-center text-xs transition">
+                💬 サイト内から直接相談を送る
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job Listings Header & Admin Add Button -->
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+            <div>
+              <h3 class="text-xl font-black text-slate-900">
+                🏥 <ruby>現在募集中<rt>げんざいぼしゅうちゅう</rt></ruby>の<ruby>介護福祉士<rt>かいごふくしし</rt></ruby>・<ruby>介護職<rt>かいごしょく</rt></ruby><ruby>求人<rt>きゅうじん</rt></ruby>
+              </h3>
+              <p class="text-xs text-slate-500 mt-1">
+                外国人スタッフ活躍中・資格手当充実の厳選求人です。気になる求人は「詳細・転職面談を申し込む」からお気軽にご相談ください。
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <select id="job-area-filter" onchange="renderJobs()"
+                class="px-3 py-2 rounded-xl border border-slate-200 text-xs font-bold bg-slate-50 text-slate-700 outline-none">
+                <option value="all">📍 すべてのエリア</option>
+                <option value="神奈川">神奈川県（横浜・湘南・川崎）</option>
+                <option value="東京">東京都（23区・多摩）</option>
+                <option value="千葉・埼玉">千葉県・埼玉県</option>
+                <option value="全国">その他全国エリア</option>
+              </select>
+              <button onclick="toggleAddJobModal(true)"
+                class="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow-sm transition">
+                ＋ 求人を追加する（管理者用）
+              </button>
+            </div>
+          </div>
+
+          <!-- Jobs List Container -->
+          <div id="jobs-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 6: RANKING -->
+      <section id="view-ranking" class="hidden space-y-5">
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+            <div>
+              <h2 class="text-xl font-black text-slate-900">🏆 学習ランキング・受講生進捗一覧</h2>
+              <p class="text-xs text-slate-500 mt-0.5">完了日数（最大60日）と獲得スコアによる総合順位（Googleスプレッドシート連携対応）</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="toggleGasModal(true)" class="px-3.5 py-2 bg-slate-100 text-slate-700 border border-slate-200 rounded-xl text-xs font-bold hover:bg-slate-200">
+                ⚙️ Googleシート連携設定
+              </button>
+              <button onclick="syncWithGoogleSheet(true)" class="px-4 py-2 bg-sky-50 text-sky-700 border border-sky-200 rounded-xl text-xs font-bold hover:bg-sky-100">
+                🔄 最新データと同期する
+              </button>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr class="border-b border-slate-200 text-slate-500 text-xs">
+                  <th class="py-3 px-3">順位</th>
+                  <th class="py-3 px-3">氏名</th>
+                  <th class="py-3 px-3">学生番号</th>
+                  <th class="py-3 px-3">所属学校・勤務先</th>
+                  <th class="py-3 px-3 text-right">完了日数</th>
+                  <th class="py-3 px-3 text-right">総合スコア</th>
+                </tr>
+              </thead>
+              <tbody id="ranking-tbody" class="divide-y divide-slate-100">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- MODAL: JOB INQUIRY / MENDAN CONSENT -->
+  <div id="job-inquiry-modal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 class="font-black text-lg text-slate-900">💼 転職相談・合格祝い5s特典エントリー</h3>
+        <button onclick="closeJobInquiryModal()" class="text-slate-400 hover:text-slate-700 font-bold text-xl">✕</button>
+      </div>
+      <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900 leading-relaxed">
+        <strong>🎁 特典条件：</strong>介護福祉士国家試験に合格し、転職面談（面談同意）を実施された方に<strong>5s（5,000円相当）</strong>を進呈いたします。
+      </div>
+      <form id="job-inquiry-form" class="space-y-3.5">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">希望求人・相談内容</label>
+          <input type="text" id="inq-job-title" readonly
+            class="w-full px-3.5 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-bold text-slate-700" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">現在の在留資格・受験状況 *</label>
+            <select id="inq-status" required class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white">
+              <option value="今年度受験予定（実務者研修修了/見込）">今年度受験予定</option>
+              <option value="介護福祉士合格済み">介護福祉士 合格済み</option>
+              <option value="特定技能1号（介護）で勤務中">特定技能1号（介護）勤務中</option>
+              <option value="技能実習・EPA・留学生">技能実習・EPA・留学生</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">希望転職時期</label>
+            <select id="inq-timing" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white">
+              <option value="試験合格後すぐ">試験合格後すぐ</option>
+              <option value="1〜3ヶ月以内">1〜3ヶ月以内</option>
+              <option value="まずは情報収集・面談のみ">まずは情報収集・面談のみ</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">連絡先（電話番号 / LINE ID / メールアドレス） *</label>
+          <input type="text" id="inq-contact" required placeholder="例：080-1234-5678 / LINE: nguyen_kaigo"
+            class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs" />
+        </div>
+        <label class="flex items-start gap-2 p-3 rounded-xl bg-amber-50 border border-amber-200 cursor-pointer">
+          <input type="checkbox" id="inq-mendan-consent" required checked class="mt-0.5 accent-emerald-600" />
+          <span class="text-xs text-amber-950 font-bold leading-snug">
+            キャリアアドバイザーとの転職面談（面談同意）および合格後の5s特典案内に同意します。
+          </span>
+        </label>
+        <div class="flex flex-col sm:flex-row gap-2 pt-1">
+          <button type="submit"
+            class="flex-1 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl text-xs shadow-sm">
+            ✅ サイトから送信する（Googleシート連携）
+          </button>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScsIrE_BmmLoCmao0_5X-VoTNlZCdrwAGPX99uEyziZl-UCJg/viewform?usp=header"
+             target="_blank" rel="noopener noreferrer"
+             class="py-2.5 px-4 bg-amber-500 hover:bg-amber-600 text-slate-950 font-black rounded-xl text-xs text-center">
+            Googleフォームでも開く ↗
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: ADD NEW JOB (FOR ADMIN) -->
+  <div id="add-job-modal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 class="font-black text-lg text-slate-900">＋ 新しい介護福祉士求人を追加</h3>
+        <button onclick="toggleAddJobModal(false)" class="text-slate-400 hover:text-slate-700 font-bold text-xl">✕</button>
+      </div>
+      <p class="text-xs text-slate-500">
+        新しい求人情報を登録すると、求人一覧ページに即時反映されます。（HTML内の <code>INITIAL_JOBS</code> 配列にも同じ形式で追加可能です）
+      </p>
+      <form id="add-job-form" class="space-y-3">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">施設名・求人タイトル *</label>
+          <input type="text" id="new-job-title" required placeholder="例：特別養護老人ホーム 湘南さくら苑（介護福祉士・正社員）"
+            class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">エリア区分 *</label>
+            <select id="new-job-area" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white">
+              <option value="神奈川">神奈川</option>
+              <option value="東京">東京</option>
+              <option value="千葉・埼玉">千葉・埼玉</option>
+              <option value="全国">全国</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">勤務地詳細 *</label>
+            <input type="text" id="new-job-location" required placeholder="例：神奈川県藤沢市（駅徒歩8分）"
+              class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">給与（月給・年収） *</label>
+            <input type="text" id="new-job-salary" required placeholder="例：月給 275,000円〜320,000円"
+              class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">資格手当・賞与</label>
+            <input type="text" id="new-job-bonus" placeholder="例：介護福祉士手当 2万円 / 賞与年2回"
+              class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">特徴タグ（カンマ区切り）</label>
+          <input type="text" id="new-job-tags" placeholder="例：介護ビザ対応, 住宅手当あり, 夜勤少なめ"
+            class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">仕事内容・アピールポイント</label>
+          <textarea id="new-job-desc" rows="2" placeholder="ベトナム・ネパール人スタッフ多数在籍。プリセプター制度で安心です。"
+            class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs"></textarea>
+        </div>
+        <button type="submit" class="w-full py-2.5 bg-sky-600 hover:bg-sky-700 text-white font-bold rounded-xl text-xs">
+          求人一覧に追加する
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- GOOGLE APPS SCRIPT MODAL -->
+  <div id="gas-modal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 class="font-black text-lg text-slate-900">📋 Googleフォーム・スプレッドシート統合管理スクリプト</h3>
+        <button onclick="toggleGasModal(false)" class="text-slate-400 hover:text-slate-700 font-bold text-xl">✕</button>
+      </div>
+      <ol class="text-xs text-slate-600 space-y-1.5 list-decimal list-inside">
+        <li>Googleフォームの<strong>「回答」タブ ＞「スプレッドシートにリンク」</strong>をクリックして、回答用スプレッドシートを開きます。</li>
+        <li>そのスプレッドシートの上部メニュー<strong>「拡張機能」＞「Apps Script」</strong>を開きます。</li>
+        <li>以下のコードを貼り付けて保存し、<strong>「デプロイ」＞「新しいデプロイ」＞「ウェブアプリ」</strong>（アクセスできるユーザー：全員）として公開します。</li>
+        <li>本ファイルにはすでにあなたのウェブアプリURLが標準設定されています（学習進捗＋転職面談エントリーの両方を自動記録します）。</li>
+      </ol>
+      <div class="relative">
+        <pre id="gas-code-block" class="bg-slate-900 text-emerald-300 p-4 rounded-xl text-xs overflow-x-auto leading-relaxed">function doPost(e) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var data = JSON.parse(e.postData.contents);
+
+  // 転職・面談希望エントリーの場合
+  if (data.type === "job_inquiry") {
+    var jobSheet = ss.getSheetByName("転職・合格特典希望") || ss.insertSheet("転職・合格特典希望");
+    if (jobSheet.getLastRow() === 0) {
+      jobSheet.appendRow(["申込日時", "氏名", "学生番号", "所属", "希望求人", "在留資格・受験状況", "希望時期", "連絡先", "面談同意(5s対象)"]);
+    }
+    jobSheet.appendRow([new Date(), data.name, data.studentId, data.org, data.jobTitle, data.status, data.timing, data.contact, data.mendanConsent ? "同意済み(5s対象)" : "未同意"]);
+    return ContentService.createTextOutput(JSON.stringify({status: "success"})).setMimeType(ContentService.MimeType.JSON);
+  }
+
+  // 学習進捗管理の場合
+  var sheet = ss.getSheetByName("学習進捗管理") || ss.insertSheet("学習進捗管理");
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(["初回ログイン日時", "最終学習日時", "氏名", "学生番号", "所属学校・勤務先", "選択言語", "完了日数", "完了した日程一覧", "総合スコア", "弱点領域"]);
+  }
+  var rows = sheet.getDataRange().getValues();
+  var foundRow = -1;
+  for (var i = 1; i < rows.length; i++) {
+    if (String(rows[i][3]) === String(data.studentId)) {
+      foundRow = i + 1;
+      break;
+    }
+  }
+  var now = new Date();
+  var completedListStr = (data.completedList || []).join(", ");
+  if (foundRow > 0) {
+    var firstLogin = rows[foundRow - 1][0] || now;
+    var rowValues = [firstLogin, now, data.name, data.studentId, data.org, data.lang, data.completedDays, completedListStr, data.score, data.weakDomain];
+    sheet.getRange(foundRow, 1, 1, rowValues.length).setValues([rowValues]);
+  } else {
+    sheet.appendRow([now, now, data.name, data.studentId, data.org, data.lang, data.completedDays, completedListStr, data.score, data.weakDomain]);
+  }
+  return ContentService.createTextOutput(JSON.stringify({status: "success"})).setMimeType(ContentService.MimeType.JSON);
+}
+
+function doGet(e) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sheet = ss.getSheetByName("学習進捗管理");
+  if (!sheet) {
+    return ContentService.createTextOutput(JSON.stringify([])).setMimeType(ContentService.MimeType.JSON);
+  }
+  var rows = sheet.getDataRange().getValues();
+  var list = [];
+  for (var i = 1; i < rows.length; i++) {
+    list.push({
+      name: rows[i][2],
+      studentId: rows[i][3],
+      org: rows[i][4],
+      completedDays: Number(rows[i][6]) || 0,
+      score: Number(rows[i][8]) || 0
+    });
+  }
+  list.sort(function(a, b) { return b.score - a.score; });
+  return ContentService.createTextOutput(JSON.stringify(list)).setMimeType(ContentService.MimeType.JSON);
+}</pre>
+        <button onclick="copyGasCode()" class="mt-2 w-full py-2.5 bg-sky-600 hover:bg-sky-700 text-white font-bold rounded-xl text-xs">
+          コードをコピーする
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ==========================================
+    // 0. ADMIN CONFIGURATION
+    // ==========================================
+    const DEFAULT_GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwr0LxcQD5r71G32dEiNrlM-ocWyJsA3ZPKgIUSOoQKi61zmTQ94DhQT2vwgCzNO0deng/exec";
+    const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScsIrE_BmmLoCmao0_5X-VoTNlZCdrwAGPX99uEyziZl-UCJg/viewform?usp=header";
+    const TOTAL_PROGRAM_DAYS = 60;
+    const QUESTIONS_PER_DAY = 5;
+
+    // ==========================================
+    // 0.5 INITIAL KAIGOFUKUSHISHI JOB LISTINGS
+    // ==========================================
+    const INITIAL_JOBS = [
+      {
+        id: "JOB01",
+        title: "特別養護老人ホーム 湘南ケアビレッジ（介護福祉士・正社員）",
+        area: "神奈川",
+        location: "神奈川県藤沢市（JR藤沢駅バス10分・車通勤OK）",
+        salary: "月給 285,000円 〜 335,000円（夜勤5回含む）",
+        bonus: "介護福祉士資格手当 25,000円 / 賞与年2回（計3.5ヶ月分）",
+        tags: ["介護ビザ切替OK", "合格後採用枠", "住宅手当2万円", "外国人スタッフ15名在籍"],
+        desc: "ベトナム・ネパール出身の介護福祉士がリーダーとして活躍中！国家試験合格見込み段階での内定・面談も歓迎します。"
+      },
+      {
+        id: "JOB02",
+        title: "介護付き有料老人ホーム 横浜シーサイドテラス（正社員）",
+        area: "神奈川",
+        location: "神奈川県横浜市西区（横浜駅徒歩12分）",
+        salary: "月給 295,000円 〜 350,000円",
+        bonus: "資格手当 20,000円 / 処遇改善加算手当 / 賞与年2回",
+        tags: ["駅チカ", "年収420万円以上可", "介護ビザ更新実績多数", "教育担当制"],
+        desc: "ICT見守りシステム導入で記録業務の負担を軽減。日本語学習サポートやキャリアアップ研修が充実しています。"
+      },
+      {
+        id: "JOB03",
+        title: "グループホーム 世田谷ひだまりの家（介護福祉士・夜勤専従/日勤選択可）",
+        area: "東京",
+        location: "東京都世田谷区（小田急線経堂駅徒歩7分）",
+        salary: "月給 290,000円 〜 340,000円",
+        bonus: "介護福祉士手当 30,000円 / 決算賞与あり",
+        tags: ["少人数ユニットケア", "残業ほぼなし", "資格手当3万円", "特定技能→介護ビザ切替支援"],
+        desc: "1ユニット9名の家庭的な雰囲気の施設です。入居者様一人ひとりに寄り添うケアを実践したい方におすすめです。"
+      },
+      {
+        id: "JOB04",
+        title: "リハビリ強化型デイサービス 浦和アクティブ（日勤のみ・日曜休み）",
+        area: "千葉・埼玉",
+        location: "埼玉県さいたま市浦和区（浦和駅徒歩9分）",
+        salary: "月給 260,000円 〜 305,000円（夜勤なし）",
+        bonus: "資格手当 20,000円 / 賞与年2回",
+        tags: ["夜勤なし・日勤のみ", "日曜定休", "家族滞在ビザ相談OK", "未経験・新卒歓迎"],
+        desc: "夜勤がないため生活リズムを保ちながら長く働けます。国家資格取得を機に日勤帯へ転職したい方に人気です。"
+      }
+    ];
+
+    // ==========================================
+    // 1. QUESTION BANK (Expanded Kaigo Exam Topics)
+    // ==========================================
+    const QUESTION_BANK = [
+      {
+        id: "Q001",
+        domain: "人間と社会",
+        topic: "人間の尊厳と自立・ICF",
+        jaHtml: "<ruby>国際生活機能分類<rt>こくさいせいかつきのうぶんるい</rt></ruby>（ICF）において、「<ruby>参加<rt>さんか</rt></ruby>」に<ruby>該当<rt>がいとう</rt></ruby>するものとして、<ruby>最<rt>もっと</rt></ruby>も<ruby>適切<rt>てきせつ</rt></ruby>なものを1つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+        jaPlain: "国際生活機能分類（ICF）において、「参加」に該当するものとして、最も適切なものを1つ選びなさい。",
+        trans: {
+          vi: "Trong Phân loại Quốc tế về Chức năng, Khuyết tật và Sức khỏe (ICF), hãy chọn 1 đáp án phù hợp nhất thuộc về yếu tố 'Sự tham gia (参加)'.",
+          ne: "अन्तर्राष्ट्रिय कार्यक्षमता वर्गीकरण (ICF) मा 'सहभागिता (参加)' अन्तर्गत पर्ने सबैभन्दा उपयुक्त विकल्प छान्नुहोस्।",
+          en: "In the International Classification of Functioning, Disability and Health (ICF), choose the most appropriate example of 'Participation'.",
+          zh: "在《国际功能、残疾和健康分类》（ICF）中，请选择最符合“参与（参加）”的一项。"
+        },
+        options: [
+          {
+            jaHtml: "<ruby>地域<rt>ちいき</rt></ruby>のボランティア<ruby>活動<rt>かつどう</rt></ruby>に<ruby>役員<rt>やくいん</rt></ruby>として<ruby>携<rt>たずさ</rt></ruby>わる。",
+            trans: { vi: "Tham gia hoạt động tình nguyện địa phương với tư cách ủy viên ban tổ chức.", ne: "स्थानीय स्वयंसेवी गतिविधिमा पदाधिकारीको रूपमा संलग्न हुनु।", en: "Serving as an officer in local volunteer activities.", zh: "作为干事参与社区志愿者活动。" }
+          },
+          {
+            jaHtml: "<ruby>歩行器<rt>ほこうき</rt></ruby>を<ruby>使用<rt>しよう</rt></ruby>して<ruby>自宅<rt>じたく</rt></ruby>の<ruby>廊下<rt>ろうか</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>く。",
+            trans: { vi: "Sử dụng khung tập đi để đi lại ở hành lang trong nhà.", ne: "वाकर प्रयोग गरेर घरको करिडोरमा हिँड्नु।", en: "Walking down the home hallway using a walker.", zh: "使用助行器在家中走廊行走。" }
+          },
+          {
+            jaHtml: "<ruby>脳梗塞<rt>のうこうそく</rt></ruby>の<ruby>後遺症<rt>こういしょう</rt></ruby>により<ruby>右片麻痺<rt>みぎかたまひ</rt></ruby>がある。",
+            trans: { vi: "Bị liệt nửa người bên phải do di chứng của nhồi máu não.", ne: "मस्तिष्कघातको असरले दाहिने पक्षघात हुनु।", en: "Having right hemiplegia due to cerebral infarction.", zh: "因脑梗塞后遗症导致右侧偏瘫。" }
+          },
+          {
+            jaHtml: "<ruby>自宅<rt>じたく</rt></ruby>の<ruby>玄関<rt>げんかん</rt></ruby>にスロープを<ruby>設置<rt>せっち</rt></ruby>する。",
+            trans: { vi: "Lắp đặt đường dốc tại lối vào cửa chính của nhà.", ne: "घरको प्रवेशद्वारमा र्‍याम्प (स्लोप) जडान गर्नु।", en: "Installing a ramp at the home entrance.", zh: "在自家玄关安装坡道。" }
+          }
+        ],
+        correct: 0,
+        expJa: "ICFにおける「参加」とは、家庭や地域社会での役割を果たすことを指します。選択肢2は「活動」、3は「心身機能・身体構造」、4は「環境因子」に該当します。",
+        expTrans: {
+          vi: "'Sự tham gia' trong ICF chỉ việc đảm nhận vai trò trong gia đình và xã hội. Đáp án 2 là 'Hoạt động', 3 là 'Chức năng/cấu trúc cơ thể', 4 là 'Yếu tố môi trường'.",
+          ne: "ICF मा 'सहभागिता' भन्नाले परिवार र समाजमा भूमिका निर्वाह गर्नु हो। विकल्प २ 'गतिविधि', ३ 'शारीरिक कार्य/संरचना', र ४ 'वातावरणीय तत्व' हुन्।",
+          en: "'Participation' in ICF refers to involvement in life situations and social roles. Option 2 is 'Activity', 3 is 'Body Functions', and 4 is 'Environmental Factors'.",
+          zh: "ICF中的“参与”是指在家庭或社区中履行社会角色。选项2属于“活动”，3属于“身体功能与结构”，4属于“环境因素”。"
+        },
+        vocab: [
+          { term: "国際生活機能分類", reading: "こくさいせいかつきのうぶんるい", meaning: { vi: "Phân loại chức năng quốc tế (ICF)", ne: "अन्तर्राष्ट्रिय कार्यक्षमता वर्गीकरण", en: "ICF", zh: "国际功能分类" } },
+          { term: "右片麻痺", reading: "みぎかたまひ", meaning: { vi: "Liệt nửa người bên phải", ne: "दाहिने पक्षघात", en: "Right hemiplegia", zh: "右侧偏瘫" } },
+          { term: "環境因子", reading: "かんきょういんし", meaning: { vi: "Yếu tố môi trường", ne: "वातावरणीय तत्व", en: "Environmental factor", zh: "环境因素" } },
+          { term: "心身機能", reading: "しんしんきのう", meaning: { vi: "Chức năng tâm sinh lý", ne: "शारीरिक तथा मानसिक कार्य", en: "Body functions", zh: "身心功能" } }
+        ]
+      },
+      {
+        id: "Q002",
+        domain: "人間と社会",
+        topic: "介護保険制度の仕組み",
+        jaHtml: "<ruby>介護保険制度<rt>かいごほけんせいど</rt></ruby>における<ruby>第<rt>だい</rt></ruby>1<ruby>号被保険者<rt>ごうひほけんしゃ</rt></ruby>の<ruby>対象年齢<rt>たいしょうねんれい</rt></ruby>として、<ruby>正<rt>ただ</rt></ruby>しいものを1つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+        jaPlain: "介護保険制度における第1号被保険者の対象年齢として、正しいものを1つ選びなさい。",
+        trans: {
+          vi: "Hãy chọn 1 đáp án đúng về độ tuổi đối tượng của Người được bảo hiểm loại 1 (第1号被保険者) trong chế độ bảo hiểm chăm sóc điều dưỡng.",
+          ne: "दीर्घकालीन हेरचाह बीमा प्रणालीमा प्रथम श्रेणीको बीमित व्यक्ति (第1号被保険者) को उमेर समूह छान्नुहोस्।",
+          en: "Choose the correct age group for Category 1 Insured Persons under the Long-Term Care Insurance System.",
+          zh: "请选择介护保险制度中第1号被保险人的对象年龄。"
+        },
+        options: [
+          {
+            jaHtml: "40<ruby>歳以上<rt>さいいじょう</rt></ruby>65<ruby>歳未満<rt>さいみまん</rt></ruby>",
+            trans: { vi: "Từ 40 tuổi đến dưới 65 tuổi", ne: "४० वर्षदेखि ६५ वर्षमुनि", en: "40 to under 65 years old", zh: "40岁以上不满65岁" }
+          },
+          {
+            jaHtml: "65<ruby>歳以上<rt>さいいじょう</rt></ruby>",
+            trans: { vi: "Từ 65 tuổi trở lên", ne: "६५ वर्ष वा सोभन्दा माथि", en: "65 years old and over", zh: "65岁以上" }
+          },
+          {
+            jaHtml: "70<ruby>歳以上<rt>さいいじょう</rt></ruby>",
+            trans: { vi: "Từ 70 tuổi trở lên", ne: "७० वर्ष वा सोभन्दा माथि", en: "70 years old and over", zh: "70岁以上" }
+          },
+          {
+            jaHtml: "75<ruby>歳以上<rt>さいいじょう</rt></ruby>",
+            trans: { vi: "Từ 75 tuổi trở lên", ne: "७५ वर्ष वा सोभन्दा माथि", en: "75 years old and over", zh: "75岁以上" }
+          }
+        ],
+        correct: 1,
+        expJa: "介護保険の第1号被保険者は「65歳以上の者」です。40歳以上65歳未満の医療保険加入者は第2号被保険者となります。",
+        expTrans: {
+          vi: "Người được bảo hiểm loại 1 của bảo hiểm chăm sóc là 'người từ 65 tuổi trở lên'. Người từ 40 đến dưới 65 tuổi tham gia bảo hiểm y tế là loại 2.",
+          ne: "हेरचाह बीमाको प्रथम श्रेणी बीमित '६५ वर्ष वा माथिका व्यक्ति' हुन्। ४०–६४ वर्षका व्यक्ति द्वितीय श्रेणीमा पर्छन्।",
+          en: "Category 1 insured persons are those aged 65 and over. Those aged 40 to 64 with health insurance are Category 2.",
+          zh: "介护保险的第1号被保险人为“65岁以上人员”。40岁以上不满65岁的医疗保险参保人为第2号被保险人。"
+        },
+        vocab: [
+          { term: "第1号被保険者", reading: "だいいちごうひほけんしゃ", meaning: { vi: "Người được bảo hiểm loại 1 (từ 65 tuổi)", ne: "प्रथम श्रेणी बीमित", en: "Category 1 insured person", zh: "第1号被保险人" } },
+          { term: "介護保険制度", reading: "かいごほけんせいど", meaning: { vi: "Chế độ bảo hiểm chăm sóc", ne: "हेरचाह बीमा प्रणाली", en: "Long-term care insurance system", zh: "介护保险制度" } }
+        ]
+      },
+      {
+        id: "Q003",
+        domain: "介護",
+        topic: "ボディメカニクス・移動介護",
+        jaHtml: "ボディメカニクスの<ruby>基本原則<rt>きほんげんそく</rt></ruby>を<ruby>活用<rt>かつよう</rt></ruby>した<ruby>介護方法<rt>かいごほうほう</rt></ruby>として、<ruby>最<rt>もっと</rt></ruby>も<ruby>適切<rt>てきせつ</rt></ruby>なものを1つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+        jaPlain: "ボディメカニクスの基本原則を活用した介護方法として、最も適切なものを1つ選びなさい。",
+        trans: {
+          vi: "Hãy chọn 1 phương pháp chăm sóc phù hợp nhất áp dụng nguyên tắc cơ bản của cơ học cơ thể (Body Mechanics).",
+          ne: "बडी मेकानिक्स (Body Mechanics) को आधारभूत सिद्धान्त प्रयोग गरिएको सबैभन्दा उपयुक्त हेरचाह विधि छान्नुहोस्।",
+          en: "Choose the most appropriate caregiving method utilizing the basic principles of body mechanics.",
+          zh: "请选择最合理运用人体力学（Body Mechanics）基本原则的介护方法。"
+        },
+        options: [
+          {
+            jaHtml: "<ruby>介護福祉職<rt>かいごふくししょく</rt></ruby>の<ruby>支持基底面積<rt>しじきていめんせき</rt></ruby>を<ruby>狭<rt>せま</rt></ruby>くして<ruby>立<rt>た</rt></ruby>つ。",
+            trans: { vi: "Đứng thu hẹp diện tích chân đế của nhân viên chăm sóc.", ne: "हेरचाहकर्ताको आधार क्षेत्रफल साँघुरो बनाएर उभिनु।", en: "Stand with a narrow base of support.", zh: "缩小介护人员的支撑面站立。" }
+          },
+          {
+            jaHtml: "<ruby>利用者<rt>りようしゃ</rt></ruby>の<ruby>身体<rt>しんたい</rt></ruby>を<ruby>介護福祉職<rt>かいごふくししょく</rt></ruby>にできるだけ<ruby>近<rt>ちか</rt></ruby>づける。",
+            trans: { vi: "Đưa cơ thể người sử dụng lại gần sát nhân viên chăm sóc nhất có thể.", ne: "सेवाग्राहीको शरीरलाई हेरचाहकर्ताको सकेसम्म नजिक ल्याउनु।", en: "Bring the user's body as close to the caregiver as possible.", zh: "尽量让服务对象的身体靠近介护人员。" }
+          },
+          {
+            jaHtml: "<ruby>腰<rt>こし</rt></ruby>をひねりながら<ruby>利用者<rt>りようしゃ</rt></ruby>をベッドの<ruby>端<rt>はし</rt></ruby>へ<ruby>移動<rt>いどう</rt></ruby>させる。",
+            trans: { vi: "Vừa vặn xoắn thắt lưng vừa di chuyển người dùng ra mép giường.", ne: "कम्मर बटार्दै सेवाग्राहीलाई ओछ्यानको छेउमा सार्नु।", en: "Twist the waist while moving the user to the edge of the bed.", zh: "一边扭转腰部一边将服务对象移至床边。" }
+          },
+          {
+            jaHtml: "<ruby>膝<rt>ひざ</rt></ruby>を<ruby>伸<rt>の</rt></ruby>ばしたまま<ruby>中腰<rt>ちゅうごし</rt></ruby>で<ruby>抱<rt>かか</rt></ruby>え<ruby>上<rt>あ</rt></ruby>げる。",
+            trans: { vi: "Giữ thẳng đầu gối và cúi khom lưng để nhấc bổng người dùng lên.", ne: "घुँडा सीधा राखेर कम्मर झुकाएर उचाल्नु।", en: "Lift the user with knees straight and back bent.", zh: "保持膝盖伸直、弯腰将人抱起。" }
+          }
+        ],
+        correct: 1,
+        expJa: "重心同士を近づけることで、小さな力で安全に介助でき、介護者の腰痛予防につながります。支持基底面積は広く取り、重心は低く保ちます。",
+        expTrans: {
+          vi: "Đưa hai trọng tâm lại gần nhau giúp hỗ trợ an toàn bằng lực nhỏ và phòng ngừa đau thắt lưng. Cần mở rộng diện tích chân đế và hạ thấp trọng tâm.",
+          ne: "गुरुत्वाकर्षण केन्द्रहरू नजिक ल्याउँदा थोरै बलले सुरक्षित रूपमा सहयोग गर्न सकिन्छ र कम्मर दुखाइबाट बच्न सकिन्छ।",
+          en: "Bringing centers of gravity closer allows safe assistance with less force and prevents back pain. Keep the base of support wide and center of gravity low.",
+          zh: "使双方重心靠近可以用较小的力量安全介护，并预防介护人员腰痛。支撑面应宽，重心应低。"
+        },
+        vocab: [
+          { term: "支持基底面積", reading: "しじきていめんせき", meaning: { vi: "Diện tích chân đế", ne: "आधार क्षेत्रफल", en: "Base of support", zh: "支撑面" } },
+          { term: "重心", reading: "じゅうしん", meaning: { vi: "Trọng tâm", ne: "गुरुत्वाकर्षण केन्द्र", en: "Center of gravity", zh: "重心" } },
+          { term: "腰痛予防", reading: "ようつうよぼう", meaning: { vi: "Phòng ngừa đau thắt lưng", ne: "कम्मर दुखाइ रोकथाम", en: "Back pain prevention", zh: "预防腰痛" } }
+        ]
+      },
+      {
+        id: "Q004",
+        domain: "介護",
+        topic: "入浴の介護（片麻痺のある利用者）",
+        jaHtml: "<ruby>右片麻痺<rt>みぎかたまひ</rt></ruby>のある<ruby>利用者<rt>りようしゃ</rt></ruby>が<ruby>浴槽<rt>よくそう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>るときの<ruby>介護方法<rt>かいごほうほう</rt></ruby>として、<ruby>最<rt>もっと</rt></ruby>も<ruby>適切<rt>てきせつ</rt></ruby>なものを1つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+        jaPlain: "右片麻痺のある利用者が浴槽に入るときの介護方法として、最も適切なものを1つ選びなさい。",
+        trans: {
+          vi: "Hãy chọn 1 phương pháp hỗ trợ phù hợp nhất khi người sử dụng bị liệt nửa người bên phải bước vào bồn tắm.",
+          ne: "दाहिने पक्षघात भएका सेवाग्राही बाथटबमा पस्दा अपनाइने सबैभन्दा उपयुक्त हेरचाह विधि छान्नुहोस्।",
+          en: "Choose the most appropriate caregiving method when a user with right hemiplegia enters a bathtub.",
+          zh: "请选择右侧偏瘫的服务对象进入浴缸时最恰当的介护方法。"
+        },
+        options: [
+          {
+            jaHtml: "<ruby>健側<rt>けんそく</rt></ruby>（<ruby>左側<rt>ひだりがわ</rt></ruby>）から<ruby>浴槽<rt>よくそう</rt></ruby>をまたいで<ruby>入<rt>はい</rt></ruby>る。",
+            trans: { vi: "Bước chân bên lành (bên trái) qua thành bồn tắm vào trước.", ne: "सद्दे खुट्टा (बायाँ) बाट बाथटब नाघेर भित्र पस्ने।", en: "Step into the bathtub starting with the unaffected (left) side.", zh: "从健侧（左侧）跨入浴缸。" }
+          },
+          {
+            jaHtml: "<ruby>患側<rt>かんそく</rt></ruby>（<ruby>右側<rt>みぎがわ</rt></ruby>）から<ruby>浴槽<rt>よくそう</rt></ruby>をまたいで<ruby>入<rt>はい</rt></ruby>る。",
+            trans: { vi: "Bước chân bên liệt (bên phải) qua thành bồn tắm vào trước.", ne: "पक्षघात भएको खुट्टा (दायाँ) बाट बाथटब नाघेर भित्र पस्ने।", en: "Step into the bathtub starting with the affected (right) side.", zh: "从患侧（右侧）跨入浴缸。" }
+          },
+          {
+            jaHtml: "<ruby>湯<rt>ゆ</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>は44℃<ruby>以上<rt>いじょう</rt></ruby>の<ruby>熱<rt>あつ</rt></ruby>めに<ruby>設定<rt>せってい</rt></ruby>する。",
+            trans: { vi: "Chỉnh nhiệt độ nước nóng trên 44°C.", ne: "पानीको तापक्रम ४४ डिग्री सेल्सियसभन्दा माथि राख्ने।", en: "Set the water temperature above 44°C.", zh: "将水温设定在44℃以上。" }
+          },
+          {
+            jaHtml: "<ruby>食後<rt>しょくご</rt></ruby>すぐの<ruby>入浴<rt>にゅうよく</rt></ruby>を<ruby>勧<rt>すす</rt></ruby>める。",
+            trans: { vi: "Khuyên người dùng tắm ngay sau khi ăn xong.", ne: "खाना खाएलगत्तै नुहाउन सल्लाह दिने।", en: "Recommend bathing immediately after a meal.", zh: "建议饭后立即入浴。" }
+          }
+        ],
+        correct: 0,
+        expJa: "片麻痺のある方が浴槽に入る際は、手すりを持って安定した状態で「健側（健康な側）」からまたぎます。湯温は38〜40℃程度が適切で、食後すぐの入浴は避けます。",
+        expTrans: {
+          vi: "Khi người liệt nửa người bước vào bồn tắm, cần vịn tay vịn giữ thăng bằng và bước 'bên lành (健側)' vào trước. Nhiệt độ nước phù hợp là 38–40°C và tránh tắm ngay sau bữa ăn.",
+          ne: "पक्षघात भएका व्यक्ति बाथटबमा पस्दा रेलिङ समातेर सन्तुलन मिलाई 'सद्दे खुट्टा (健側)' पहिले भित्र हाल्नुपर्छ। पानीको तापक्रम ३८–४० डिग्री उपयुक्त हुन्छ।",
+          en: "When entering a bathtub, hold the handrail for stability and step in with the unaffected side (健側) first. Water temperature should be 38–40°C; avoid bathing right after meals.",
+          zh: "偏瘫患者进入浴缸时，应在扶好扶手保持稳定的状态下从“健侧”跨入。水温以38～40℃为宜，避免饭后立即入浴。"
+        },
+        vocab: [
+          { term: "健側", reading: "けんそく", meaning: { vi: "Bên lành (không bị liệt)", ne: "सद्दे भाग", en: "Unaffected side", zh: "健侧" } },
+          { term: "患側", reading: "かんそく", meaning: { vi: "Bên liệt / bên bị bệnh", ne: "प्रभावित/पक्षघात भएको भाग", en: "Affected side", zh: "患侧" } },
+          { term: "浴槽", reading: "よくそう", meaning: { vi: "Bồn tắm", ne: "बाथटब", en: "Bathtub", zh: "浴缸" } }
+        ]
+      },
+      {
+        id: "Q005",
+        domain: "介護",
+        topic: "衣服の着脱介護（脱健着患）",
+        jaHtml: "<ruby>左片麻痺<rt>ひだりかたまひ</rt></ruby>のある<ruby>利用者<rt>りようしゃ</rt></ruby>の<ruby>上着<rt>うわぎ</rt></ruby>（前開き）を<ruby>交換<rt>こうかん</rt></ruby>するときの<ruby>手順<rt>てじゅん</rt></ruby>として、<ruby>最<rt>もっと</rt></ruby>も<ruby>適切<rt>てきせつ</rt></ruby>なものを1つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+        jaPlain: "左片麻痺のある利用者の上着（前開き）を交換するときの手順として、最も適切なものを1つ選びなさい。",
+        trans: {
+          vi: "Hãy chọn 1 trình tự phù hợp nhất khi thay áo khoác mở cúc trước cho người sử dụng bị liệt nửa người bên trái.",
+          ne: "बायाँ पक्षघात भएका सेवाग्राहीको अगाडि खुल्ने लुगा फेर्दा अपनाइने सबैभन्दा उपयुक्त क्रम छान्नुहोस्।",
+          en: "Choose the most appropriate procedure for changing a front-opening top for a user with left hemiplegia.",
+          zh: "请选择为左侧偏瘫的服务对象更换前开襟上衣时最恰当的步骤。"
+        },
+        options: [
+          {
+            jaHtml: "<ruby>左側<rt>ひだりがわ</rt></ruby>から<ruby>脱<rt>ぬ</rt></ruby>ぎ、<ruby>右側<rt>みぎがわ</rt></ruby>から<ruby>着<rt>き</rt></ruby>る。",
+            trans: { vi: "Cởi từ bên trái (bên liệt), mặc từ bên phải (bên lành).", ne: "बायाँबाट फुकाल्ने र दायाँबाट लगाउने।", en: "Undress from the left side, dress from the right side.", zh: "从左侧脱下，从右侧穿上。" }
+          },
+          {
+            jaHtml: "<ruby>右側<rt>みぎがわ</rt></ruby>から<ruby>脱<rt>ぬ</rt></ruby>ぎ、<ruby>左側<rt>ひだりがわ</rt></ruby>から<ruby>着<rt>き</rt></ruby>る。",
+            trans: { vi: "Cởi từ bên phải (bên lành), mặc từ bên trái (bên liệt).", ne: "दायाँ (सद्दे) बाट फुकाल्ने र बायाँ (पक्षघात) बाट लगाउने।", en: "Undress from the right (unaffected) side, dress from the left (affected) side.", zh: "从右侧（健侧）脱下，从左侧（患侧）穿上。" }
+          },
+          {
+            jaHtml: "<ruby>両方<rt>りょうほう</rt></ruby>の<ruby>袖<rt>そで</rt></ruby>を<ruby>同時<rt>どうじ</rt></ruby>に<ruby>脱<rt>ぬ</rt></ruby>がせる。",
+            trans: { vi: "Cởi cả hai tay áo cùng một lúc.", ne: "दुवै बाहुला एकैसाथ फुकाल्ने।", en: "Remove both sleeves at the same time.", zh: "同时脱下两只袖子。" }
+          },
+          {
+            jaHtml: "<ruby>仰臥位<rt>ぎょうがい</rt></ruby>のまま<ruby>無理<rt>むり</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>き<ruby>抜<rt>ぬ</rt></ruby>く。",
+            trans: { vi: "Kéo mạnh áo ra khi người dùng vẫn nằm ngửa.", ne: "उत्तानो सुतेकै अवस्थामा जबरजस्ती तान्ने।", en: "Pull off forcefully while supine.", zh: "在仰卧位状态下强行拉出。" }
+          }
+        ],
+        correct: 1,
+        expJa: "着脱の基本原則は「脱健着患（だっけんちゃっかん）」です。健側（右側）から脱ぎ、患側（左側）から袖を通すことで患側への負担を防ぎます。",
+        expTrans: {
+          vi: "Nguyên tắc cơ bản khi thay đồ là 'Cởi lành mặc liệt (脱健着患)'. Cởi từ bên phải (lành) và xỏ tay áo bên trái (liệt) trước để tránh gây áp lực lên bên liệt.",
+          ne: "लुगा लगाउने र फुकाल्ने आधारभूत सिद्धान्त '脱健着患' (सद्देबाट फुकाल्ने, पक्षघातबाट लगाउने) हो।",
+          en: "The basic rule is 'undress healthy side first, dress affected side first' (脱健着患). Undress from the right and put the sleeve on the left first.",
+          zh: "穿脱衣服的基本原则是“脱健穿患”。先脱健侧（右侧），先穿患侧（左侧），以避免对患侧造成负担。"
+        },
+        vocab: [
+          { term: "脱健着患", reading: "だっけんちゃっかん", meaning: { vi: "Cởi bên lành, mặc bên liệt", ne: "सद्देबाट फुकाल्ने, पक्षघातबाट लगाउने", en: "Undress healthy, dress affected", zh: "脱健穿患" } },
+          { term: "仰臥位", reading: "ぎょうがい", meaning: { vi: "Tư thế nằm ngửa", ne: "उत्तानो सुतेको अवस्था", en: "Supine position", zh: "仰卧位" } }
+        ]
+      },
+      {
+        id: "Q006",
+        domain: "こころとからだのしくみ",
+        topic: "認知症の理解（BPSDと中核症状）",
+        jaHtml: "アルツハイマー<ruby>型認知症<rt>がたにんちしょう</rt></ruby>の「<ruby>中核症状<rt>ちゅうかくしょうじょう</rt></ruby>」に<ruby>該当<rt>がいとう</rt></ruby>するものとして、<ruby>正<rt>ただ</rt></ruby>しいものを1つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+        jaPlain: "アルツハイマー型認知症の「中核症状」に該当するものとして、正しいものを1つ選びなさい。",
+        trans: {
+          vi: "Hãy chọn 1 đáp án đúng thuộc về 'Triệu chứng cốt lõi (中核症状)' của bệnh sa sút trí tuệ thể Alzheimer.",
+          ne: "अल्जाइमर डिमेन्सियाको 'मुख्य लक्षण (中核症状)' अन्तर्गत पर्ने सही विकल्प छान्नुहोस्।",
+          en: "Choose the correct symptom classified as a 'Core Symptom' of Alzheimer's disease.",
+          zh: "请选择属于阿尔茨海默病“核心症状（中核症状）”的正确选项。"
+        },
+        options: [
+          {
+            jaHtml: "<ruby>物盗<rt>ものど</rt></ruby>られ<ruby>妄想<rt>もうそう</rt></ruby>",
+            trans: { vi: "Hoang tưởng bị mất trộm đồ", ne: "सामान चोरिएको भ्रम (Delusion of theft)", en: "Delusion of theft", zh: "被盗妄想" }
+          },
+          {
+            jaHtml: "<ruby>見当識障害<rt>けんとうしきしょうがい</rt></ruby>",
+            trans: { vi: "Rối loạn định hướng (thời gian, không gian, con người)", ne: "दिशा र समयको भ्रम (Disorientation)", en: "Disorientation", zh: "定向力障碍" }
+          },
+          {
+            jaHtml: "<ruby>徘徊<rt>はいかい</rt></ruby>",
+            trans: { vi: "Đi lang thang", ne: "यताउति भौंतारिनु (Wandering)", en: "Wandering", zh: "徘徊" }
+          },
+          {
+            jaHtml: "<ruby>抑うつ<rt>よくうつ</rt></ruby>",
+            trans: { vi: "Trầm cảm, u uất", ne: "डिप्रेसन / उदासी", en: "Depression", zh: "抑郁" }
+          }
+        ],
+        correct: 1,
+        expJa: "脳の神経細胞が壊れることで直接起こる「中核症状」には、記憶障害、見当識障害、理解・判断力の低下、実行機能障害などがあります。他の3つは行動・心理症状（BPSD）です。",
+        expTrans: {
+          vi: "'Triệu chứng cốt lõi' xảy ra trực tiếp do tế bào thần kinh não bị tổn thương gồm: suy giảm trí nhớ, rối loạn định hướng, giảm khả năng phán đoán. 3 đáp án còn lại là triệu chứng hành vi & tâm lý (BPSD).",
+          ne: "मस्तिष्कका स्नायु कोषहरू नष्ट हुँदा प्रत्यक्ष देखिने 'मुख्य लक्षण' मा स्मरणशक्ति ह्रास र दिशा/समयको भ्रम पर्दछन्। बाँकी ३ वटा BPSD हुन्।",
+          en: "'Core symptoms' caused directly by brain cell damage include memory impairment, disorientation, and impaired judgment. The other three are BPSD.",
+          zh: "由脑神经细胞受损直接引起的“核心症状”包括记忆障碍、定向力障碍、理解判断力下降等。其余三项属于行为与心理症状（BPSD）。"
+        },
+        vocab: [
+          { term: "中核症状", reading: "ちゅうかくしょうじょう", meaning: { vi: "Triệu chứng cốt lõi", ne: "मुख्य लक्षण", en: "Core symptoms", zh: "核心症状" } },
+          { term: "見当識障害", reading: "けんとうしきしょうがい", meaning: { vi: "Rối loạn định hướng", ne: "दिशा/समयको भ्रम", en: "Disorientation", zh: "定向力障碍" } },
+          { term: "行動・心理症状", reading: "こうどう・しんりしょうじょう", meaning: { vi: "Triệu chứng hành vi & tâm lý (BPSD)", ne: "व्यवहार र मनोवैज्ञानिक लक्षण", en: "BPSD", zh: "行为和心理症状" } }
+        ]
+      },
+      {
+        id: "Q007",
+        domain: "こころとからだのしくみ",
+        topic: "睡眠の仕組み（レム睡眠・ノンレム睡眠）",
+        jaHtml: "<ruby>高齢者<rt>こうれいしゃ</rt></ruby>の<ruby>睡眠<rt>すいみん</rt></ruby>の<ruby>特徴<rt>とくちょう</rt></ruby>として、<ruby>正<rt>ただ</rt></ruby>しいものを1つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+        jaPlain: "高齢者の睡眠の特徴として、正しいものを1つ選びなさい。",
+        trans: {
+          vi: "Hãy chọn 1 đáp án đúng về đặc điểm giấc ngủ của người cao tuổi.",
+          ne: "वृद्धवृद्धाहरूको निद्राको विशेषताको रूपमा सही विकल्प छान्नुहोस्।",
+          en: "Choose the correct characteristic of sleep in older adults.",
+          zh: "请选择关于老年人睡眠特征的正确选项。"
+        },
+        options: [
+          {
+            jaHtml: "<ruby>深<rt>ふか</rt></ruby>いノンレム<ruby>睡眠<rt>すいみん</rt></ruby>が<ruby>増加<rt>ぞうか</rt></ruby>する。",
+            trans: { vi: "Giấc ngủ sâu Non-REM tăng lên.", ne: "गहिरो नन-रेम (Non-REM) निद्रा बढ्छ।", en: "Deep non-REM sleep increases.", zh: "深度非快速眼动睡眠增加。" }
+          },
+          {
+            jaHtml: "<ruby>中途覚醒<rt>ちゅうとかくせい</rt></ruby>や<ruby>早朝覚醒<rt>そうちょうかくせい</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える。",
+            trans: { vi: "Tỉnh giấc giữa đêm và tỉnh giấc sớm buổi sáng tăng lên.", ne: "राति बीचमा ब्युँझिने र बिहान सबेरै ब्युँझिने समस्या बढ्छ।", en: "Nighttime awakenings and early morning awakenings increase.", zh: "夜间中途觉醒和清晨早醒增多。" }
+          },
+          {
+            jaHtml: "<ruby>総睡眠時間<rt>そうすいみんじかん</rt></ruby>が<ruby>若年者<rt>じゃくねんしゃ</rt></ruby>より<ruby>長<rt>なが</rt></ruby>くなる。",
+            trans: { vi: "Tổng thời gian ngủ dài hơn người trẻ.", ne: "कुल सुत्ने समय युवाहरूको भन्दा लामो हुन्छ।", en: "Total sleep duration becomes longer than in young adults.", zh: "总睡眠时间比年轻人更长。" }
+          },
+          {
+            jaHtml: "<ruby>入眠<rt>にゅうみん</rt></ruby>までの<ruby>時間<rt>じかん</rt></ruby>が<ruby>短<rt>みじか</rt></ruby>くなる。",
+            trans: { vi: "Thời gian đi vào giấc ngủ ngắn lại.", ne: "निदाउन लाग्ने समय छोटो हुन्छ।", en: "Sleep onset latency becomes shorter.", zh: "入睡所需时间变短。" }
+          }
+        ],
+        correct: 1,
+        expJa: "加齢に伴い深いノンレム睡眠が減少し、浅い睡眠が増えるため、夜間の中途覚醒や早朝覚醒が多くなります。",
+        expTrans: {
+          vi: "Cùng với tuổi tác, giấc ngủ sâu Non-REM giảm đi và giấc ngủ nông tăng lên, nên người cao tuổi dễ bị tỉnh giấc giữa đêm và dậy sớm.",
+          ne: "उमेर बढ्दै जाँदा गहिरो निद्रा कम हुने भएकाले राति बीचमा ब्युँझिने र बिहान चाँडै ब्युँझिने हुन्छ।",
+          en: "With aging, deep non-REM sleep decreases and light sleep increases, leading to frequent nighttime and early morning awakenings.",
+          zh: "随着年龄增长，深度非快速眼动睡眠减少，浅睡眠增多，因此夜间中途觉醒和早醒会增加。"
+        },
+        vocab: [
+          { term: "中途覚醒", reading: "ちゅうとかくせい", meaning: { vi: "Tỉnh giấc giữa đêm", ne: "राति बीचमा ब्युँझिनु", en: "Nighttime awakening", zh: "中途觉醒" } },
+          { term: "早朝覚醒", reading: "そうちょうかくせい", meaning: { vi: "Tỉnh giấc quá sớm", ne: "बिहान सबेरै ब्युँझिनु", en: "Early morning awakening", zh: "早醒" } }
+        ]
+      },
+      {
+        id: "Q008",
+        domain: "医療的ケア",
+        topic: "喀痰吸引・経管栄養",
+        jaHtml: "<ruby>介護福祉士<rt>かいごふくしし</rt></ruby>が<ruby>実施<rt>じっし</rt></ruby>できる<ruby>口腔内<rt>こうくうない</rt></ruby>の<ruby>喀痰吸引<rt>かくたんきゅういん</rt></ruby>の<ruby>範囲<rt>はんい</rt></ruby>として、<ruby>正<rt>ただ</rt></ruby>しいものを1つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+        jaPlain: "介護福祉士が実施できる口腔内の喀痰吸引の範囲として、正しいものを1つ選びなさい。",
+        trans: {
+          vi: "Hãy chọn 1 đáp án đúng về phạm vi hút đờm vùng khoang miệng mà nhân viên chăm sóc phúc lợi (Kaigofukushishi) được phép thực hiện.",
+          ne: "केयर वर्कर (Kaigofukushishi) ले गर्न सक्ने मुखभित्रको खकार तान्ने (Suction) दायरा बारे सही विकल्प छान्नुहोस्।",
+          en: "Choose the correct scope of oral sputum suctioning that a Certified Care Worker is permitted to perform.",
+          zh: "请选择介护福祉士可实施的口腔内吸痰范围的正确选项。"
+        },
+        options: [
+          {
+            jaHtml: "<ruby>咽頭<rt>いんとう</rt></ruby>の<ruby>手前<rt>てまえ</rt></ruby>まで",
+            trans: { vi: "Đến phía trước vùng hầu họng (咽頭の手前まで)", ne: "घाँटी (Pharynx) को अगाडिसम्म मात्र", en: "Up to just before the pharynx", zh: "至咽部前方为止" }
+          },
+          {
+            jaHtml: "<ruby>気管分岐部<rt>きかんぶんきぶ</rt></ruby>まで",
+            trans: { vi: "Đến chỗ chia nhánh khí quản", ne: "श्वासप्रश्वास नली छुट्टिने ठाउँसम्म", en: "Up to the tracheal bifurcation", zh: "至气管分叉处为止" }
+          },
+          {
+            jaHtml: "<ruby>喉頭<rt>こうとう</rt></ruby>の<ruby>奥<rt>おく</rt></ruby>まで",
+            trans: { vi: "Đến sâu bên trong thanh quản", ne: "स्वरयन्त्र (Larynx) को भित्रसम्म", en: "Deep into the larynx", zh: "至喉部深处为止" }
+          },
+          {
+            jaHtml: "<ruby>声門<rt>せいもん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えた<ruby>部位<rt>ぶい</rt></ruby>まで",
+            trans: { vi: "Đến vị trí vượt qua thanh môn", ne: "भोकल कर्ड (Glottis) पार गरेर भित्रसम्म", en: "Beyond the glottis", zh: "超过声门的部位" }
+          }
+        ],
+        correct: 0,
+        expJa: "介護福祉士（認定特定行為業務従事者等）が行える口腔内・鼻腔内吸引の範囲は「咽頭の手前まで」と定められています。咽頭より奥は医療行為となり医師・看護師のみ実施可能です。",
+        expTrans: {
+          vi: "Phạm vi hút đờm khoang miệng/mũi mà Kaigofukushishi được làm được quy định là 'đến phía trước vùng hầu họng (咽頭の手前まで)'. Sâu hơn hầu họng chỉ bác sĩ và điều dưỡng mới được làm.",
+          ne: "केयर वर्करले गर्न पाउने मुख/नाकको खकार तान्ने सीमा 'घाँटी (Pharynx) को अगाडिसम्म' मात्र तोकिएको छ।",
+          en: "The permitted scope for oral/nasal suctioning by a care worker is strictly 'up to just before the pharynx'. Deeper suctioning is restricted to doctors and nurses.",
+          zh: "介护福祉士可执行的口腔及鼻腔吸痰范围规定为“至咽部前方为止”。咽部深处属于医疗行为，仅限医生和护士操作。"
+        },
+        vocab: [
+          { term: "喀痰吸引", reading: "かくたんきゅういん", meaning: { vi: "Hút đờm", ne: "खकार तान्ने प्रक्रिया", en: "Sputum suctioning", zh: "吸痰" } },
+          { term: "咽頭の手前", reading: "いんとうのてまえ", meaning: { vi: "Phía trước hầu họng", ne: "घाँटीको अगाडि", en: "Before the pharynx", zh: "咽部前方" } },
+          { term: "経管栄養", reading: "けいかんえいよう", meaning: { vi: "Dinh dưỡng qua ống thông", ne: "नलीमार्फत पोषण", en: "Tube feeding", zh: "管饲营养" } }
+        ]
+      },
+      {
+        id: "Q009",
+        domain: "医療的ケア",
+        topic: "経管栄養の体位と管理",
+        jaHtml: "<ruby>経管栄養<rt>けいかんえいよう</rt></ruby>の<ruby>栄養剤<rt>えいようざい</rt></ruby>を<ruby>注入<rt>ちゅうにゅう</rt></ruby>するときの<ruby>利用者<rt>りようしゃ</rt></ruby>の<ruby>体位<rt>たいい</rt></ruby>として、<ruby>最<rt>もっと</rt></ruby>も<ruby>適切<rt>てきせつ</rt></ruby>なものを1つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+        jaPlain: "経管栄養の栄養剤を注入するときの利用者の体位として、最も適切なものを1つ選びなさい。",
+        trans: {
+          vi: "Hãy chọn 1 tư thế phù hợp nhất của người sử dụng khi bơm dung dịch dinh dưỡng qua ống thông (経管栄養).",
+          ne: "नलीमार्फत पोषण (Tube Feeding) दिँदा सेवाग्राहीको सबैभन्दा उपयुक्त शारीरिक स्थिति छान्नुहोस्।",
+          en: "Choose the most appropriate body position for a user receiving tube feeding.",
+          zh: "请选择实施管饲营养注入时服务对象的最恰当体位。"
+        },
+        options: [
+          {
+            jaHtml: "<ruby>上半身<rt>じょうはんしん</rt></ruby>を30〜60<ruby>度挙上<rt>どきょじょう</rt></ruby>した<ruby>姿勢<rt>しせい</rt></ruby>（ファウラー<ruby>位<rt>い</rt></ruby>）",
+            trans: { vi: "Tư thế nâng cao nửa thân trên 30–60 độ (tư thế Fowler)", ne: "माथिल्लो शरीर ३०–६० डिग्री उठाएको अवस्था (Fowler's position)", en: "Upper body elevated 30–60 degrees (Fowler's position)", zh: "上半身抬高30～60度的姿势（半卧位）" }
+          },
+          {
+            jaHtml: "<ruby>水平<rt>すいへい</rt></ruby>な<ruby>仰臥位<rt>ぎょうがい</rt></ruby>（0<ruby>度<rt>ど</rt></ruby>）",
+            trans: { vi: "Tư thế nằm ngửa phẳng hoàn toàn (0 độ)", ne: "समतल उत्तानो सुतेको अवस्था (० डिग्री)", en: "Flat supine position (0 degrees)", zh: "水平仰卧位（0度）" }
+          },
+          {
+            jaHtml: "<ruby>腹臥位<rt>ふくがい</rt></ruby>（うつぶせ）",
+            trans: { vi: "Tư thế nằm sấp", ne: "घोप्टो सुतेको अवस्था", en: "Prone position", zh: "俯卧位" }
+          },
+          {
+            jaHtml: "<ruby>頭低位<rt>とうていい</rt></ruby>（<ruby>頭<rt>あたま</rt></ruby>を<ruby>下<rt>さ</rt></ruby>げた<ruby>姿勢<rt>しせい</rt></ruby>）",
+            trans: { vi: "Tư thế hạ thấp đầu", ne: "टाउको तल पारेको अवस्था", en: "Head-down position", zh: "头低位" }
+          }
+        ],
+        correct: 0,
+        expJa: "逆流による誤嚥性肺炎を防ぐため、注入中および注入後30分〜1時間程度は上半身を30〜60度挙上した姿勢（ファウラー位・半座位）を保ちます。",
+        expTrans: {
+          vi: "Để phòng ngừa viêm phổi hít do trào ngược, trong khi bơm và sau khi bơm 30 phút – 1 tiếng cần giữ tư thế nâng nửa thân trên 30–60 độ (tư thế Fowler).",
+          ne: "खाना फर्किएर फोक्सोमा जान (Aspiration) बाट रोक्न माथिल्लो शरीर ३०–६० डिग्री उठाएर राख्नुपर्छ।",
+          en: "To prevent aspiration pneumonia caused by reflux, keep the upper body elevated at 30–60 degrees during feeding and for 30–60 minutes afterward.",
+          zh: "为防止反流引起吸入性肺炎，注入期间及注入后30分钟至1小时左右应保持上半身抬高30～60度（半卧位）。"
+        },
+        vocab: [
+          { term: "ファウラー位", reading: "ふぁうらーい", meaning: { vi: "Tư thế nửa nằm nửa ngồi (Fowler)", ne: "फाउलर पोजिसन", en: "Fowler's position", zh: "半卧位" } },
+          { term: "誤嚥性肺炎", reading: "ごえんせいはいえん", meaning: { vi: "Viêm phổi hít (do sặc)", ne: "सर्किएर हुने निमोनिया", en: "Aspiration pneumonia", zh: "吸入性肺炎" } }
+        ]
+      },
+      {
+        id: "Q010",
+        domain: "人間と社会",
+        topic: "ノーマライゼーション・権利擁護",
+        jaHtml: "「ノーマライゼーションの<ruby>父<rt>ちち</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれ、デンマークで1959<ruby>年法<rt>ねんほう</rt></ruby>の<ruby>制定<rt>せいてい</rt></ruby>に<ruby>尽力<rt>じんりょく</rt></ruby>した<ruby>人物<rt>じんぶつ</rt></ruby>として、<ruby>正<rt>ただ</rt></ruby>しいものを1つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+        jaPlain: "「ノーマライゼーションの父」と呼ばれ、デンマークで1959年法の制定に尽力した人物として、正しいものを1つ選びなさい。",
+        trans: {
+          vi: "Hãy chọn 1 nhân vật được gọi là 'Cha đẻ của Bình thường hóa (Normalization)' và có công ban hành Đạo luật năm 1959 tại Đan Mạch.",
+          ne: "'नर्मलाइजेसनका पिता' भनिने र डेनमार्कमा सन् १९५९ को ऐन निर्माणमा योगदान पुर्‍याउने व्यक्ति को हुन्?",
+          en: "Choose the person known as the 'Father of Normalization' who worked to enact the 1959 Act in Denmark.",
+          zh: "请选择被称为“正常化之父”并在丹麦致力于制定1959年法案的人物。"
+        },
+        options: [
+          {
+            jaHtml: "バンク－ミケルセン（Bank-Mikkelsen, N.）",
+            trans: { vi: "Bank-Mikkelsen, N.", ne: "बैंक-मिकेल्सन (Bank-Mikkelsen)", en: "Niels Erik Bank-Mikkelsen", zh: "班克-米克尔森" }
+          },
+          {
+            jaHtml: "リッチモンド（Richmond, M.）",
+            trans: { vi: "Richmond, M.", ne: "रिचमन्ड (Richmond)", en: "Mary Richmond", zh: "里士满" }
+          },
+          {
+            jaHtml: "マズロー（Maslow, A.）",
+            trans: { vi: "Maslow, A.", ne: "मास्लो (Maslow)", en: "Abraham Maslow", zh: "马斯洛" }
+          },
+          {
+            jaHtml: "キューブラー・ロス（Kübler-Ross, E.）",
+            trans: { vi: "Kübler-Ross, E.", ne: "कुब्लर-रोस (Kübler-Ross)", en: "Elisabeth Kübler-Ross", zh: "库伯勒-罗斯" }
+          }
+        ],
+        correct: 0,
+        expJa: "バンク－ミケルセンは「ノーマライゼーションの父」と呼ばれ、障害のある人もない人も当たり前に生活できる社会理念を提唱しました。",
+        expTrans: {
+          vi: "Bank-Mikkelsen được gọi là 'Cha đẻ của Bình thường hóa', đề xướng tư tưởng xã hội nơi người khuyết tật và người không khuyết tật đều sống bình đẳng.",
+          ne: "बैंक-मिकेल्सनलाई 'नर्मलाइजेसनका पिता' भनिन्छ, जसले अपाङ्गता भएका व्यक्तिले पनि सामान्य जीवन जिउन पाउनुपर्छ भन्ने विचार अघि सारे।",
+          en: "Niels Erik Bank-Mikkelsen is known as the 'Father of Normalization,' advocating for societies where people with disabilities live normal lives.",
+          zh: "班克-米克尔森被称为“正常化之父”，倡导残障人士与健全人同样正常生活的社会理念。"
+        },
+        vocab: [
+          { term: "ノーマライゼーション", reading: "のーまらいぜーしょん", meaning: { vi: "Bình thường hóa (hòa nhập cộng đồng)", ne: "नर्मलाइजेसन", en: "Normalization", zh: "正常化理念" } },
+          { term: "権利擁護", reading: "けんりようご", meaning: { vi: "Bảo vệ quyền lợi", ne: "अधिकार संरक्षण", en: "Advocacy", zh: "权益维护" } }
+        ]
+      }
+    ];
+
+    // Generate 60-Day Pre-Exam Syllabus Schedule (10 + 20 + 20 + 10 = 60 Days)
+    const DAY_TOPICS = [
+      {
+        range: [1, 10],
+        domain: "人間と社会",
+        titles: [
+          "人間の尊厳と自立",
+          "ICF（国際生活機能分類）",
+          "ノーマライゼーションと権利擁護",
+          "介護保険制度の仕組み",
+          "障害者総合支援法",
+          "成年後見制度と虐待防止",
+          "地域包括ケアシステム",
+          "ケアマネジメントとチームアプローチ",
+          "バリアフリーと住宅改修",
+          "人間と社会 60日対策総まとめ"
+        ]
+      },
+      {
+        range: [11, 30],
+        domain: "介護",
+        titles: [
+          "介護の基本・自立支援",
+          "ボディメカニクスの基本原則",
+          "移動・移乗の介護技術",
+          "食事の介護・誤嚥予防",
+          "排泄の介護・尊厳保持",
+          "入浴・清潔保持の介護",
+          "衣服の着脱介護（脱健着患）",
+          "睡眠・安楽な体位の介護",
+          "コミュニケーションの基本技法",
+          "視覚・聴覚障害者との会話",
+          "失語症・構音障害の支援",
+          "介護過程の展開（アセスメント）",
+          "介護計画（ケアプラン）と記録（SOAP）",
+          "車いす・杖・歩行器の選定",
+          "ベッドメイキングと褥瘡予防",
+          "終末期ケア・グリーフケア",
+          "感染症対策（スタンダードプリコーション）",
+          "事故防止・ヒヤリハット・災害対策",
+          "認知症の人への対応原則",
+          "介護領域 60日対策総まとめ"
+        ]
+      },
+      {
+        range: [31, 50],
+        domain: "こころとからだのしくみ",
+        titles: [
+          "老化に伴う身体的変化",
+          "バイタルサインの測定と観察",
+          "脳血管疾患（脳梗塞・脳出血）",
+          "パーキンソン病の理解",
+          "関節リウマチと骨粗鬆症",
+          "心疾患・高血圧症・糖尿病",
+          "呼吸器疾患（COPD・誤嚥性肺炎）",
+          "皮膚の構造と褥瘡（床ずれ）",
+          "視覚・聴覚の加齢変化",
+          "咀嚼・嚥下・排泄のメカニズム",
+          "アルツハイマー型認知症",
+          "血管性・レビー小体型・前頭側頭型認知症",
+          "認知症の中核症状とBPSD",
+          "せん妄とうつ病の違い",
+          "記憶の仕組みと欲求階層説",
+          "防衛機制・ストレスとコーピング",
+          "障害と死の受容過程",
+          "睡眠の仕組み（レム・ノンレム）",
+          "薬物の副作用と脱水症予防",
+          "こころとからだ 60日対策総まとめ"
+        ]
+      },
+      {
+        range: [51, 60],
+        domain: "医療的ケア",
+        titles: [
+          "医療的ケアの法的根拠と実施範囲",
+          "感染予防と標準予防策・PPE",
+          "呼吸の仕組みと異常の観察",
+          "喀痰吸引の基礎知識（口腔・鼻腔）",
+          "気管カニューレ内部の吸引",
+          "吸引時の観察ポイントと緊急対応",
+          "経管栄養の基礎知識と種類",
+          "胃ろう・腸ろう・経鼻経管栄養",
+          "注入時の体位（ファウラー位）と管理",
+          "試験直前 60日間総仕上げ模擬テスト"
+        ]
+      }
+    ];
+
+    const SYLLABUS_60 = [];
+    DAY_TOPICS.forEach(group => {
+      for (let d = group.range[0]; d <= group.range[1]; d++) {
+        const titleIndex = (d - group.range[0]) % group.titles.length;
+        SYLLABUS_60.push({
+          day: d,
+          domain: group.domain,
+          title: group.titles[titleIndex]
+        });
+      }
+    });
+
+    // ==========================================
+    // 2. APPLICATION STATE
+    // ==========================================
+    let state = {
+      user: null,
+      furigana: true,
+      showTranslation: true,
+      completedDays: [], // array of day numbers (1..60)
+      wrongQuestionIds: [], // array of question IDs
+      customJobs: [], // user/admin added jobs
+      domainStats: {
+        "人間と社会": { correct: 0, total: 0 },
+        "介護": { correct: 0, total: 0 },
+        "こころとからだのしくみ": { correct: 0, total: 0 },
+        "医療的ケア": { correct: 0, total: 0 }
+      },
+      score: 0
+    };
+
+    let quizState = {
+      mode: "day", // 'day' or 'review'
+      dayNumber: 1,
+      questions: [],
+      currentIndex: 0,
+      correctCount: 0,
+      answered: false,
+      timerSeconds: 0,
+      timerInterval: null
+    };
+
+    // ==========================================
+    // 3. INITIALIZATION & AUTH
+    // ==========================================
+    window.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("input-gas-url").value = DEFAULT_GAS_WEB_APP_URL;
+      const saved = localStorage.getItem("kaigo_60_state_v2");
+      if (saved) {
+        try {
+          state = { ...state, ...JSON.parse(saved) };
+          if (state.user && !state.user.gasUrl) {
+            state.user.gasUrl = DEFAULT_GAS_WEB_APP_URL;
+          }
+          state.completedDays = (state.completedDays || []).filter(d => d >= 1 && d <= TOTAL_PROGRAM_DAYS);
+          state.customJobs = state.customJobs || [];
+        } catch (e) {}
+      }
+      if (state.user) {
+        showApp();
+      }
+    });
+
+    function saveState() {
+      localStorage.setItem("kaigo_60_state_v2", JSON.stringify(state));
+    }
+
+    document.getElementById("login-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("input-name").value.trim();
+      const studentId = document.getElementById("input-student-id").value.trim();
+      const org = document.getElementById("input-org").value.trim();
+      const lang = document.getElementById("input-lang").value;
+      const gasUrl = document.getElementById("input-gas-url").value.trim() || DEFAULT_GAS_WEB_APP_URL;
+
+      state.user = { name, studentId, org, lang, gasUrl };
+      saveState();
+      showApp();
+      syncWithGoogleSheet(false);
+    });
+
+    function logout() {
+      if (confirm("ログアウトしますか？（学習データはブラウザに保存されています）")) {
+        state.user = null;
+        saveState();
+        document.getElementById("app-screen").classList.add("hidden");
+        document.getElementById("login-screen").classList.remove("hidden");
+      }
+    }
+
+    function showApp() {
+      document.getElementById("login-screen").classList.add("hidden");
+      document.getElementById("app-screen").classList.remove("hidden");
+      document.getElementById("header-lang-select").value = state.user.lang || "vi";
+      document.getElementById("header-user-info").textContent =
+        `${state.user.name}（学生番号: ${state.user.studentId} / ${state.user.org}）`;
+      applyFuriganaClass();
+      renderRoadmap("all");
+      updateDashboardStats();
+      renderJobs();
+      renderRanking();
+    }
+
+    // ==========================================
+    // 4. UI CONTROLS (Furigana, Lang, Tabs)
+    // ==========================================
+    function toggleFurigana() {
+      state.furigana = !state.furigana;
+      saveState();
+      applyFuriganaClass();
+    }
+
+    function applyFuriganaClass() {
+      const btn = document.getElementById("btn-furigana");
+      if (state.furigana) {
+        document.body.classList.remove("hide-furigana");
+        btn.textContent = "ふりがな: ON";
+      } else {
+        document.body.classList.add("hide-furigana");
+        btn.textContent = "ふりがな: OFF";
+      }
+    }
+
+    function changeLanguage(newLang) {
+      if (state.user) {
+        state.user.lang = newLang;
+        saveState();
+        if (!document.getElementById("view-quiz").classList.contains("hidden")) {
+          renderQuestion();
+        }
+      }
+    }
+
+    function switchTab(tabName) {
+      ["roadmap", "review", "analytics", "jobs", "ranking"].forEach(t => {
+        document.getElementById(`view-${t}`).classList.add("hidden");
+        const tabBtn = document.getElementById(`tab-${t}`);
+        tabBtn.classList.remove("tab-active");
+        tabBtn.classList.add("text-slate-600");
+      });
+      document.getElementById("view-quiz").classList.add("hidden");
+      clearInterval(quizState.timerInterval);
+
+      document.getElementById(`view-${tabName}`).classList.remove("hidden");
+      const activeBtn = document.getElementById(`tab-${tabName}`);
+      activeBtn.classList.add("tab-active");
+      activeBtn.classList.remove("text-slate-600");
+
+      if (tabName === "review") renderReviewList();
+      if (tabName === "analytics") renderAnalytics();
+      if (tabName === "jobs") renderJobs();
+      if (tabName === "ranking") renderRanking();
+    }
+
+    // ==========================================
+    // 5. ROADMAP & DASHBOARD (60 DAYS)
+    // ==========================================
+    function updateDashboardStats() {
+      const count = state.completedDays.length;
+      const pct = Math.min(100, Math.round((count / TOTAL_PROGRAM_DAYS) * 100));
+      document.getElementById("completed-days-count").textContent = count;
+      document.getElementById("progress-percent").textContent = `${pct}%`;
+      document.getElementById("progress-bar").style.width = `${pct}%`;
+      document.getElementById("wrong-count-badge").textContent = state.wrongQuestionIds.length;
+    }
+
+    function filterDays(domain) {
+      document.querySelectorAll(".day-filter-btn").forEach(btn => {
+        if (btn.dataset.filter === domain) {
+          btn.className = "day-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-slate-800 text-white";
+        } else {
+          btn.className = "day-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50";
+        }
+      });
+      renderRoadmap(domain);
+    }
+
+    function renderRoadmap(domainFilter) {
+      const grid = document.getElementById("days-grid");
+      grid.innerHTML = "";
+      const filtered = domainFilter === "all"
+        ? SYLLABUS_60
+        : SYLLABUS_60.filter(item => item.domain === domainFilter);
+
+      filtered.forEach(item => {
+        const isDone = state.completedDays.includes(item.day);
+        const daysLeft = TOTAL_PROGRAM_DAYS - item.day;
+        const card = document.createElement("button");
+        card.onclick = () => startDayQuiz(item.day);
+        card.className = `text-left p-3.5 rounded-xl border transition flex flex-col justify-between h-28 ${
+          isDone
+            ? "bg-emerald-50/70 border-emerald-300 hover:border-emerald-400"
+            : "bg-white border-slate-200 hover:border-sky-400 hover:shadow-sm"
+        }`;
+        card.innerHTML = `
+          <div class="flex items-center justify-between w-full">
+            <span class="text-xs font-black ${isDone ? "text-emerald-700" : "text-sky-600"}">Day ${item.day} <span class="font-normal text-[10px] text-slate-400">(残り${daysLeft}日)</span></span>
+            <span class="text-xs">${isDone ? "✅" : "📝"}</span>
+          </div>
+          <div class="text-xs font-bold text-slate-800 line-clamp-2 leading-snug my-1">${item.title}</div>
+          <div class="flex items-center justify-between text-[10px] text-slate-400">
+            <span class="truncate max-w-[70%]">${item.domain}</span>
+            <span class="font-bold text-sky-600">5問</span>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    // ==========================================
+    // 6. QUIZ ENGINE (5 QUESTIONS PER DAY) & TTS
+    // ==========================================
+    function startDayQuiz(dayNumber) {
+      const dayInfo = SYLLABUS_60.find(d => d.day === dayNumber);
+      const domainQs = QUESTION_BANK.filter(q => q.domain === dayInfo.domain);
+      const otherQs = QUESTION_BANK.filter(q => q.domain !== dayInfo.domain);
+      const pool = [...domainQs, ...otherQs];
+      const offset = (dayNumber - 1) % pool.length;
+      const rotated = [...pool.slice(offset), ...pool.slice(0, offset)];
+      const prioritized = [
+        ...domainQs,
+        ...rotated.filter(q => q.domain !== dayInfo.domain)
+      ];
+      const selected = prioritized.slice(0, QUESTIONS_PER_DAY);
+
+      quizState = {
+        mode: "day",
+        dayNumber,
+        questions: selected,
+        currentIndex: 0,
+        correctCount: 0,
+        answered: false,
+        timerSeconds: 0,
+        timerInterval: null
+      };
+
+      document.getElementById("view-roadmap").classList.add("hidden");
+      document.getElementById("view-review").classList.add("hidden");
+      document.getElementById("view-quiz").classList.remove("hidden");
+
+      document.getElementById("quiz-badge").textContent = `Day ${dayNumber} / 60 ・ ${dayInfo.domain}（全5問）`;
+      document.getElementById("quiz-title").textContent = dayInfo.title;
+
+      startTimer();
+      renderQuestion();
+    }
+
+    function startStackedReview() {
+      if (state.wrongQuestionIds.length === 0) {
+        alert("現在、間違えた問題はありません！");
+        return;
+      }
+      const reviewQs = QUESTION_BANK.filter(q => state.wrongQuestionIds.includes(q.id));
+      quizState = {
+        mode: "review",
+        dayNumber: null,
+        questions: reviewQs,
+        currentIndex: 0,
+        correctCount: 0,
+        answered: false,
+        timerSeconds: 0,
+        timerInterval: null
+      };
+
+      document.getElementById("view-review").classList.add("hidden");
+      document.getElementById("view-quiz").classList.remove("hidden");
+      document.getElementById("quiz-badge").textContent = "🔁 弱点克服・積み重ね復習";
+      document.getElementById("quiz-title").textContent = `間違えた問題の再挑戦（全${reviewQs.length}問）`;
+
+      startTimer();
+      renderQuestion();
+    }
+
+    function startTimer() {
+      clearInterval(quizState.timerInterval);
+      quizState.timerSeconds = 0;
+      updateTimerDisplay();
+      quizState.timerInterval = setInterval(() => {
+        quizState.timerSeconds++;
+        updateTimerDisplay();
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const m = String(Math.floor(quizState.timerSeconds / 60)).padStart(2, "0");
+      const s = String(quizState.timerSeconds % 60).padStart(2, "0");
+      document.getElementById("quiz-timer").textContent = `${m}:${s}`;
+    }
+
+    function exitQuiz() {
+      clearInterval(quizState.timerInterval);
+      switchTab(quizState.mode === "review" ? "review" : "roadmap");
+    }
+
+    function toggleTranslationBox() {
+      state.showTranslation = !state.showTranslation;
+      const box = document.getElementById("question-trans");
+      if (state.showTranslation) box.classList.remove("hidden");
+      else box.classList.add("hidden");
+    }
+
+    function renderQuestion() {
+      const q = quizState.questions[quizState.currentIndex];
+      const lang = state.user.lang || "vi";
+      quizState.answered = false;
+
+      document.getElementById("question-counter").textContent =
+        `問題 ${quizState.currentIndex + 1} / ${quizState.questions.length}（${q.domain}）`;
+      document.getElementById("question-ja").innerHTML = q.jaHtml;
+      document.getElementById("question-trans").textContent = q.trans[lang] || q.trans.en;
+      if (state.showTranslation) {
+        document.getElementById("question-trans").classList.remove("hidden");
+      } else {
+        document.getElementById("question-trans").classList.add("hidden");
+      }
+
+      const optsContainer = document.getElementById("options-container");
+      optsContainer.innerHTML = "";
+      q.options.forEach((opt, idx) => {
+        const btn = document.createElement("button");
+        btn.id = `opt-btn-${idx}`;
+        btn.onclick = () => selectOption(idx);
+        btn.className = "w-full text-left p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:bg-sky-50/40 transition flex items-start gap-3";
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-full bg-slate-100 text-slate-700 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+            ${idx + 1}
+          </span>
+          <div class="flex-1">
+            <div class="font-bold text-sm sm:text-base text-slate-900">${opt.jaHtml}</div>
+            <div class="text-xs text-slate-500 mt-1">${opt.trans[lang] || opt.trans.en}</div>
+          </div>
+        `;
+        optsContainer.appendChild(btn);
+      });
+
+      document.getElementById("explanation-box").classList.add("hidden");
+    }
+
+    function selectOption(selectedIdx) {
+      if (quizState.answered) return;
+      quizState.answered = true;
+
+      const q = quizState.questions[quizState.currentIndex];
+      const lang = state.user.lang || "vi";
+      const isCorrect = selectedIdx === q.correct;
+
+      if (!state.domainStats[q.domain]) {
+        state.domainStats[q.domain] = { correct: 0, total: 0 };
+      }
+      state.domainStats[q.domain].total += 1;
+
+      if (isCorrect) {
+        quizState.correctCount += 1;
+        state.domainStats[q.domain].correct += 1;
+        state.score += 10;
+        state.wrongQuestionIds = state.wrongQuestionIds.filter(id => id !== q.id);
+      } else {
+        if (!state.wrongQuestionIds.includes(q.id)) {
+          state.wrongQuestionIds.push(q.id);
+        }
+      }
+
+      saveState();
+      updateDashboardStats();
+
+      q.options.forEach((_, idx) => {
+        const btn = document.getElementById(`opt-btn-${idx}`);
+        btn.disabled = true;
+        if (idx === q.correct) {
+          btn.className = "w-full text-left p-4 rounded-xl border-2 border-emerald-500 bg-emerald-50 flex items-start gap-3";
+        } else if (idx === selectedIdx && !isCorrect) {
+          btn.className = "w-full text-left p-4 rounded-xl border-2 border-rose-500 bg-rose-50 flex items-start gap-3";
+        } else {
+          btn.className = "w-full text-left p-4 rounded-xl border border-slate-200 opacity-60 flex items-start gap-3";
+        }
+      });
+
+      const banner = document.getElementById("result-banner");
+      if (isCorrect) {
+        banner.className = "p-3.5 rounded-xl font-bold text-sm bg-emerald-100 text-emerald-900 flex items-center justify-between";
+        banner.innerHTML = `<span>⭕ 正解です！（+10ポイント）</span><span>正解番号: ${q.correct + 1}</span>`;
+      } else {
+        banner.className = "p-3.5 rounded-xl font-bold text-sm bg-rose-100 text-rose-900 flex items-center justify-between";
+        banner.innerHTML = `<span>❌ 不正解（弱点復習リストに追加されました）</span><span>正解番号: ${q.correct + 1}</span>`;
+      }
+
+      document.getElementById("explanation-ja").textContent = q.expJa;
+      document.getElementById("explanation-trans").textContent = q.expTrans[lang] || q.expTrans.en;
+
+      const vocabList = document.getElementById("vocab-list");
+      vocabList.innerHTML = "";
+      q.vocab.forEach(v => {
+        const vCard = document.createElement("button");
+        vCard.type = "button";
+        vCard.onclick = () => speakJapanese(v.term);
+        vCard.className = "text-left p-2.5 rounded-lg bg-white border border-teal-200 hover:bg-teal-50 transition flex items-center justify-between gap-2";
+        vCard.innerHTML = `
+          <div>
+            <div class="text-xs font-black text-slate-900">${v.term} <span class="font-normal text-teal-700">（${v.reading}）</span></div>
+            <div class="text-[11px] text-slate-600 mt-0.5">${v.meaning[lang] || v.meaning.en}</div>
+          </div>
+          <span class="text-teal-600 text-sm">🔊</span>
+        `;
+        vocabList.appendChild(vCard);
+      });
+
+      const nextBtn = document.getElementById("btn-next-question");
+      nextBtn.textContent = quizState.currentIndex + 1 < quizState.questions.length ? "次の問題へ →" : "結果を確認して完了する 🎉";
+      document.getElementById("explanation-box").classList.remove("hidden");
+    }
+
+    function nextQuestion() {
+      if (quizState.currentIndex + 1 < quizState.questions.length) {
+        quizState.currentIndex++;
+        renderQuestion();
+      } else {
+        finishQuiz();
+      }
+    }
+
+    function finishQuiz() {
+      clearInterval(quizState.timerInterval);
+      if (quizState.mode === "day" && quizState.dayNumber) {
+        if (!state.completedDays.includes(quizState.dayNumber)) {
+          state.completedDays.push(quizState.dayNumber);
+          state.score += 50;
+        }
+      }
+      saveState();
+      updateDashboardStats();
+      syncWithGoogleSheet(false);
+
+      alert(
+        `お疲れ様でした！
+正答数: ${quizState.correctCount} / ${quizState.questions.length}
+所要時間: ${document.getElementById("quiz-timer").textContent}
+現在の総合スコア: ${state.score} pt`
+      );
+      switchTab(quizState.mode === "review" ? "review" : "roadmap");
+      renderRoadmap("all");
+    }
+
+    function speakJapanese(text) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const uttr = new SpeechSynthesisUtterance(text);
+      uttr.lang = "ja-JP";
+      uttr.rate = 0.92;
+      window.speechSynthesis.speak(uttr);
+    }
+
+    function speakCurrentQuestion() {
+      const q = quizState.questions[quizState.currentIndex];
+      speakJapanese(q.jaPlain);
+    }
+
+    function speakExplanation() {
+      const q = quizState.questions[quizState.currentIndex];
+      speakJapanese(q.expJa);
+    }
+
+    // ==========================================
+    // 7. REVIEW & ANALYTICS
+    // ==========================================
+    function renderReviewList() {
+      const container = document.getElementById("wrong-questions-list");
+      container.innerHTML = "";
+      if (state.wrongQuestionIds.length === 0) {
+        container.innerHTML = `
+          <div class="p-8 text-center bg-slate-50 rounded-xl border border-dashed border-slate-200 text-slate-500 text-sm">
+            現在、復習が必要な間違えた問題はありません。素晴らしい調子です！
+          </div>
+        `;
+        return;
+      }
+      state.wrongQuestionIds.forEach(id => {
+        const q = QUESTION_BANK.find(item => item.id === id);
+        if (!q) return;
+        const div = document.createElement("div");
+        div.className = "p-4 rounded-xl border border-rose-200 bg-rose-50/40 flex items-start justify-between gap-3";
+        div.innerHTML = `
+          <div>
+            <span class="px-2 py-0.5 bg-rose-100 text-rose-700 text-[11px] font-bold rounded">${q.domain} ・ ${q.topic}</span>
+            <p class="text-sm font-bold text-slate-800 mt-1.5">${q.jaPlain}</p>
+          </div>
+          <button onclick="speakJapanese('${q.jaPlain.replace(/'/g, "")}')" class="px-2.5 py-1.5 bg-white border border-slate-200 rounded-lg text-xs font-bold shrink-0">🔊</button>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function renderAnalytics() {
+      const grid = document.getElementById("domain-stats-grid");
+      grid.innerHTML = "";
+      let lowestDomain = null;
+      let lowestRate = 101;
+
+      Object.keys(state.domainStats).forEach(domain => {
+        const st = state.domainStats[domain];
+        const rate = st.total > 0 ? Math.round((st.correct / st.total) * 100) : 0;
+        if (st.total > 0 && rate < lowestRate) {
+          lowestRate = rate;
+          lowestDomain = domain;
+        }
+        const card = document.createElement("div");
+        card.className = "p-4 rounded-xl border border-slate-200 bg-slate-50/50";
+        card.innerHTML = `
+          <div class="flex justify-between items-center mb-2">
+            <span class="font-bold text-sm text-slate-900">${domain}</span>
+            <span class="font-black text-sm ${rate >= 60 ? "text-emerald-600" : "text-rose-600"}">
+              ${st.total > 0 ? rate + "%" : "未受験"}（${st.correct}/${st.total}問）
+            </span>
+          </div>
+          <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden">
+            <div class="${rate >= 60 ? "bg-emerald-500" : "bg-rose-500"} h-2.5 rounded-full" style="width: ${rate}%"></div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+
+      const recText = document.getElementById("study-recommendation-text");
+      if (lowestDomain) {
+        recText.innerHTML = `
+          現在のデータでは<strong>「${lowestDomain}」</strong>の正答率が <strong>${lowestRate}%</strong> と最も低くなっています。<br/>
+          まずは「弱点克服（間違えた問題）」タブで誤答問題を解き直し、その後ロードマップの「${lowestDomain}」重点日程を復習することをお勧めします。
+        `;
+      }
+    }
+
+    // ==========================================
+    // 8. JOBS BOARD & CAREER CONSULTATION
+    // ==========================================
+    function renderJobs() {
+      const grid = document.getElementById("jobs-grid");
+      if (!grid) return;
+      const areaFilter = document.getElementById("job-area-filter").value;
+      const allJobs = [...(state.customJobs || []), ...INITIAL_JOBS];
+      const filtered = areaFilter === "all" ? allJobs : allJobs.filter(j => j.area === areaFilter);
+
+      grid.innerHTML = "";
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full p-8 text-center text-sm text-slate-500 bg-slate-50 rounded-xl border border-dashed border-slate-200">該当エリアの求人は現在準備中です。他のエリアを選択するか、直接転職相談をお申し込みください。</div>`;
+        return;
+      }
+
+      filtered.forEach(job => {
+        const card = document.createElement("div");
+        card.className = "p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-400 hover:shadow-md transition flex flex-col justify-between gap-4";
+        const tagsHtml = (job.tags || []).map(t =>
+          `<span class="px-2.5 py-0.5 rounded-md bg-sky-50 text-sky-700 border border-sky-100 text-[11px] font-bold">${t}</span>`
+        ).join("");
+
+        card.innerHTML = `
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-black">📍 ${job.area}</span>
+              <span class="text-[11px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full border border-amber-200">🎁 合格＋面談で5s対象</span>
+            </div>
+            <h4 class="font-black text-base text-slate-900 leading-snug">${job.title}</h4>
+            <div class="text-xs text-slate-600 space-y-1 bg-slate-50 p-3 rounded-xl border border-slate-100">
+              <div><strong>🏢 勤務地：</strong>${job.location}</div>
+              <div><strong>💴 給与：</strong><span class="text-rose-600 font-black">${job.salary}</span></div>
+              ${job.bonus ? `<div><strong>✨ 手当・賞与：</strong>${job.bonus}</div>` : ""}
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">${job.desc || ""}</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">${tagsHtml}</div>
+          </div>
+          <div class="pt-2 border-t border-slate-100 flex items-center gap-2">
+            <button onclick="openJobInquiryModal('${job.title.replace(/'/g, "")}')"
+              class="flex-1 py-2.5 px-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl text-xs transition shadow-sm">
+              💬 この求人の詳細・転職面談を申し込む
+            </button>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function openJobInquiryModal(jobTitle) {
+      document.getElementById("inq-job-title").value = jobTitle;
+      document.getElementById("job-inquiry-modal").classList.remove("hidden");
+    }
+
+    function closeJobInquiryModal() {
+      document.getElementById("job-inquiry-modal").classList.add("hidden");
+    }
+
+    document.getElementById("job-inquiry-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const jobTitle = document.getElementById("inq-job-title").value;
+      const status = document.getElementById("inq-status").value;
+      const timing = document.getElementById("inq-timing").value;
+      const contact = document.getElementById("inq-contact").value.trim();
+      const mendanConsent = document.getElementById("inq-mendan-consent").checked;
+      const gasUrl = (state.user && state.user.gasUrl) ? state.user.gasUrl : DEFAULT_GAS_WEB_APP_URL;
+
+      if (gasUrl) {
+        try {
+          await fetch(gasUrl, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              type: "job_inquiry",
+              name: state.user ? state.user.name : "未ログイン",
+              studentId: state.user ? state.user.studentId : "-",
+              org: state.user ? state.user.org : "-",
+              jobTitle,
+              status,
+              timing,
+              contact,
+              mendanConsent
+            })
+          });
+        } catch (err) {}
+      }
+
+      alert("転職相談・面談エントリーを受け付けました！担当者よりご連絡いたします。
+（※Googleフォームからも詳細プロフィールをご登録いただけます）");
+      closeJobInquiryModal();
+    });
+
+    function toggleAddJobModal(show) {
+      const modal = document.getElementById("add-job-modal");
+      if (show) modal.classList.remove("hidden");
+      else modal.classList.add("hidden");
+    }
+
+    document.getElementById("add-job-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const title = document.getElementById("new-job-title").value.trim();
+      const area = document.getElementById("new-job-area").value;
+      const location = document.getElementById("new-job-location").value.trim();
+      const salary = document.getElementById("new-job-salary").value.trim();
+      const bonus = document.getElementById("new-job-bonus").value.trim();
+      const tagsRaw = document.getElementById("new-job-tags").value.trim();
+      const desc = document.getElementById("new-job-desc").value.trim();
+
+      const tags = tagsRaw ? tagsRaw.split(/[,、]/).map(s => s.trim()).filter(Boolean) : ["介護福祉士募集"];
+      state.customJobs = state.customJobs || [];
+      state.customJobs.unshift({
+        id: "CUSTOM_" + Date.now(),
+        title,
+        area,
+        location,
+        salary,
+        bonus,
+        tags,
+        desc
+      });
+      saveState();
+      renderJobs();
+      e.target.reset();
+      toggleAddJobModal(false);
+      alert("新しい求人を追加しました！");
+    });
+
+    // ==========================================
+    // 9. GOOGLE SHEET SYNC & RANKING
+    // ==========================================
+    async function syncWithGoogleSheet(manualAlert) {
+      const gasUrl = (state.user && state.user.gasUrl) ? state.user.gasUrl : DEFAULT_GAS_WEB_APP_URL;
+      if (!state.user || !gasUrl) {
+        if (manualAlert) alert("Google Apps ScriptのURLが未設定です。");
+        renderRanking();
+        return;
+      }
+
+      let weakDomain = "なし";
+      let minRate = 101;
+      Object.keys(state.domainStats).forEach(d => {
+        const st = state.domainStats[d];
+        if (st.total > 0) {
+          const r = Math.round((st.correct / st.total) * 100);
+          if (r < minRate) { minRate = r; weakDomain = `${d} (${r}%)`; }
+        }
+      });
+
+      try {
+        await fetch(gasUrl, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name: state.user.name,
+            studentId: state.user.studentId,
+            org: state.user.org,
+            lang: state.user.lang,
+            completedDays: state.completedDays.length,
+            completedList: [...state.completedDays].sort((a, b) => a - b).map(d => `Day${d}`),
+            score: state.score,
+            weakDomain
+          })
+        });
+        if (manualAlert) alert("Googleスプレッドシート「学習進捗管理」へ最新の学習成績を送信しました！");
+        renderRanking();
+      } catch (err) {
+        if (manualAlert) alert("同期中にエラーが発生しました。URLをご確認ください。");
+      }
+    }
+
+    async function renderRanking() {
+      const tbody = document.getElementById("ranking-tbody");
+      const gasUrl = (state.user && state.user.gasUrl) ? state.user.gasUrl : DEFAULT_GAS_WEB_APP_URL;
+      let list = [
+        { name: "チャン ティ マイ", studentId: "2026KG014", org: "湘南医療大学 介護福祉別科", completedDays: 32, score: 2680 },
+        { name: "タパ スレシュ", studentId: "2026KG022", org: "特別養護老人ホーム 湘南の風", completedDays: 25, score: 2150 },
+        { name: "王 琳（ワン リン）", studentId: "2026KG008", org: "神奈川福祉専門学校", completedDays: 18, score: 1790 }
+      ];
+
+      if (state.user) {
+        list = list.filter(item => item.studentId !== state.user.studentId);
+        list.push({
+          name: state.user.name,
+          studentId: state.user.studentId,
+          org: state.user.org,
+          completedDays: state.completedDays.length,
+          score: state.score,
+          isMe: true
+        });
+      }
+
+      if (gasUrl) {
+        try {
+          const res = await fetch(gasUrl);
+          if (res.ok) {
+            const remoteData = await res.json();
+            if (Array.isArray(remoteData) && remoteData.length > 0) {
+              list = remoteData.map(r => ({
+                ...r,
+                isMe: state.user && String(r.studentId) === String(state.user.studentId)
+              }));
+            }
+          }
+        } catch (e) {}
+      }
+
+      list.sort((a, b) => b.score - a.score);
+      tbody.innerHTML = "";
+      list.forEach((row, idx) => {
+        const tr = document.createElement("tr");
+        tr.className = row.isMe ? "bg-sky-50/80 font-bold" : "hover:bg-slate-50";
+        const medal = idx === 0 ? "🥇 1位" : idx === 1 ? "🥈 2位" : idx === 2 ? "🥉 3位" : `${idx + 1}位`;
+        tr.innerHTML = `
+          <td class="py-3 px-3 font-black text-slate-800">${medal}</td>
+          <td class="py-3 px-3 text-slate-900">${row.name} ${row.isMe ? '<span class="ml-1 px-1.5 py-0.5 text-[10px] bg-sky-600 text-white rounded">あなた</span>' : ''}</td>
+          <td class="py-3 px-3 font-mono text-xs text-slate-600">${row.studentId}</td>
+          <td class="py-3 px-3 text-xs text-slate-700">${row.org}</td>
+          <td class="py-3 px-3 text-right font-bold text-slate-800">${row.completedDays} 日</td>
+          <td class="py-3 px-3 text-right font-black text-sky-700">${row.score.toLocaleString()} pt</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function toggleGasModal(show) {
+      const modal = document.getElementById("gas-modal");
+      if (show) modal.classList.remove("hidden");
+      else modal.classList.add("hidden");
+    }
+
+    function copyGasCode() {
+      const code = document.getElementById("gas-code-block").textContent;
+      navigator.clipboard.writeText(code).then(() => {
+        alert("Google Apps Scriptのコードをクリップボードにコピーしました！");
+      });
+    }
+  </script>
+</body>
+</html>
